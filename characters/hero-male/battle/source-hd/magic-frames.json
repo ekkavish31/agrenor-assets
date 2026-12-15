@@ -1,0 +1,58 @@
+{
+  "stance/wand-sw": {
+    "sheet": "stance-wand_orb-sw.png",
+    "cell": 0,
+    "cx": 404,
+    "foot": 1112,
+    "scale": 0.30597609561752986
+  },
+  "stance/orb-sw": {
+    "sheet": "stance-wand_orb-sw.png",
+    "cell": 1,
+    "cx": 1047,
+    "foot": 1111,
+    "scale": 0.30597609561752986
+  },
+  "stance/wand-ne": {
+    "sheet": "stance-wand_orb-ne.png",
+    "cell": 0,
+    "cx": 332,
+    "foot": 1102,
+    "scale": 0.30597609561752986
+  },
+  "stance/orb-ne": {
+    "sheet": "stance-wand_orb-ne.png",
+    "cell": 1,
+    "cx": 1000,
+    "foot": 1102,
+    "scale": 0.30597609561752986
+  },
+  "cast/wand-cast-sw": {
+    "sheet": "cast-wand_orb-sw.png",
+    "cell": 0,
+    "cx": 377,
+    "foot": 1067,
+    "scale": 0.3490909090909091
+  },
+  "cast/orb-cast-sw": {
+    "sheet": "cast-wand_orb-sw.png",
+    "cell": 1,
+    "cx": 1046,
+    "foot": 1068,
+    "scale": 0.3490909090909091
+  },
+  "cast/wand-cast-ne": {
+    "sheet": "cast-wand_orb-ne.png",
+    "cell": 0,
+    "cx": 354,
+    "foot": 1037,
+    "scale": 0.32792485055508114
+  },
+  "cast/orb-cast-ne": {
+    "sheet": "cast-wand_orb-ne.png",
+    "cell": 1,
+    "cx": 1038,
+    "foot": 1036,
+    "scale": 0.32792485055508114
+  }
+}
