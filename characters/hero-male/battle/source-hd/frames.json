@@ -1,0 +1,114 @@
+{
+  "stance/unarmed-sw": {
+    "sheet": "unarmed_weight-shift-sw.png",
+    "cell": 0,
+    "cx": 370,
+    "foot": 1103,
+    "scale": 0.30597609561752986
+  },
+  "idle/weight-shift-sw": {
+    "sheet": "unarmed_weight-shift-sw.png",
+    "cell": 1,
+    "cx": 1045,
+    "foot": 1108,
+    "scale": 0.30597609561752986
+  },
+  "stance/unarmed-ne": {
+    "sheet": "unarmed_weight-shift-ne.png",
+    "cell": 0,
+    "cx": 434,
+    "foot": 1088,
+    "scale": 0.30597609561752986
+  },
+  "idle/weight-shift-ne": {
+    "sheet": "unarmed_weight-shift-ne.png",
+    "cell": 1,
+    "cx": 1105,
+    "foot": 1105,
+    "scale": 0.30597609561752986
+  },
+  "stance/one-hand-sw": {
+    "sheet": "one-hand_heavy-sw.png",
+    "cell": 0,
+    "cx": 330,
+    "foot": 1096,
+    "scale": 0.30597609561752986
+  },
+  "stance/heavy-sw": {
+    "sheet": "one-hand_heavy-sw.png",
+    "cell": 1,
+    "cx": 1053,
+    "foot": 1090,
+    "scale": 0.30597609561752986
+  },
+  "stance/one-hand-ne": {
+    "sheet": "one-hand_heavy-ne.png",
+    "cell": 0,
+    "cx": 345,
+    "foot": 1097,
+    "scale": 0.30597609561752986
+  },
+  "stance/heavy-ne": {
+    "sheet": "one-hand_heavy-ne.png",
+    "cell": 1,
+    "cx": 1050,
+    "foot": 1093,
+    "scale": 0.30597609561752986
+  },
+  "stance/long-sw": {
+    "sheet": "long_bow-sw.png",
+    "cell": 0,
+    "cx": 352,
+    "foot": 1040,
+    "scale": 0.37684003925417076
+  },
+  "stance/bow-sw": {
+    "sheet": "long_bow-sw.png",
+    "cell": 1,
+    "cx": 1080,
+    "foot": 1042,
+    "scale": 0.37684003925417076
+  },
+  "stance/long-ne": {
+    "sheet": "long_bow-ne.png",
+    "cell": 0,
+    "cx": 360,
+    "foot": 1014,
+    "scale": 0.37684003925417076
+  },
+  "stance/bow-ne": {
+    "sheet": "long_bow-ne.png",
+    "cell": 1,
+    "cx": 1050,
+    "foot": 1015,
+    "scale": 0.37684003925417076
+  },
+  "stance/tome-sw": {
+    "sheet": "tome_item-use-sw.png",
+    "cell": 0,
+    "cx": 370,
+    "foot": 1103,
+    "scale": 0.30597609561752986
+  },
+  "idle/item-use-sw": {
+    "sheet": "tome_item-use-sw.png",
+    "cell": 1,
+    "cx": 1057,
+    "foot": 1103,
+    "scale": 0.30597609561752986
+  },
+  "stance/tome-ne": {
+    "sheet": "tome_item-use-ne.png",
+    "cell": 0,
+    "cx": 368,
+    "foot": 1104,
+    "scale": 0.30597609561752986
+  },
+  "idle/item-use-ne": {
+    "sheet": "tome_item-use-ne.png",
+    "cell": 1,
+    "cx": 1020,
+    "foot": 1105,
+    "scale": 0.30597609561752986
+  }
+}
