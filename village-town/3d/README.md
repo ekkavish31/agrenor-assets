@@ -6,4 +6,5 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
   Recipes: market-a/b/c · house-hero-a/b · house-mira-a/b · forge-a/b · shop-a · bakery-a · healer-a.
 - `<group>-<prop>.glb` + `.site.json`: decoration props, each its own asset. Groups: hero, mira, market, kit.
 - `building-villager-<1..8>.glb.gz` + `.site.json`: Fernvale villager houses made by `tools/buildings/villager.py` from `village-town/buildings/npc-house-<1..8>.webp` (house body only).
-- Temple and fountain are still being reworked and are not here yet.
+- `building-temple-a` and `building-fountain-a`: unique landmarks from `tools/buildings/landmarks.py` (temple approved; the fountain statue is still being reworked). The fountain has no door: its basin blocks the middle.
+- Kit props now include the signature yard props (anvil, quench barrel, coal pile, ore cart, braziers, statue, offering table, flour sacks, display / bread tables, herb pots, street lamp, flower bed) and the standing signs `kit-sign-<type>`.

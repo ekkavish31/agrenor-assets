@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "basin",
+      "x": 0,
+      "y": 0,
+      "r": 4.55
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 0.0,
+      "y": -4.52,
+      "w": 3.6861544956585144,
+      "d": 0.42,
+      "z": 0.87611
+    },
+    {
+      "role": "step",
+      "x": 0.0,
+      "y": -4.94,
+      "w": 4.028673276228553,
+      "d": 0.42,
+      "z": 0.54341
+    },
+    {
+      "role": "step",
+      "x": 0.0,
+      "y": -5.36,
+      "w": 4.371192056798592,
+      "d": 0.42,
+      "z": 0.21071
+    }
+  ],
+  "doors": [],
+  "name": "Kit \u00b7 fountain-a"
+}
