@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [],
+  "floors": [
+    {
+      "role": "podium",
+      "x": 0.0,
+      "y": 0.15,
+      "w": 2.6,
+      "d": 1.8,
+      "z": 0.5545
+    }
+  ],
+  "doors": [],
+  "name": "Governance \u00b7 podium"
+}

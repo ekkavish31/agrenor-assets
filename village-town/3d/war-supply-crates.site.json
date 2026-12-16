@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "crates",
+      "x": 0,
+      "y": 0,
+      "w": 1.5,
+      "d": 1.2
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "War \u00b7 supply-crates"
+}
