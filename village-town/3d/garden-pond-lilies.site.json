@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "water",
+      "x": 0,
+      "y": 0,
+      "w": 2.6,
+      "d": 1.7
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Garden \u00b7 pond-lilies"
+}
