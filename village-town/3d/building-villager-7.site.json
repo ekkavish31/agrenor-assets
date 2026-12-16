@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.675,
+      "y": 0.0,
+      "w": 4.15,
+      "d": 7.5
+    }
+  ],
+  "floors": [
+    {
+      "role": "floor",
+      "x": 2.125,
+      "y": 0.0,
+      "w": 1.75,
+      "d": 7.2,
+      "z": 0.68758
+    },
+    {
+      "role": "step",
+      "x": 3.2,
+      "y": -0.25,
+      "w": 0.4,
+      "d": 1.8,
+      "z": 0.49113
+    },
+    {
+      "role": "step",
+      "x": 3.58,
+      "y": -0.25,
+      "w": 0.4,
+      "d": 1.8,
+      "z": 0.29468
+    },
+    {
+      "role": "step",
+      "x": 3.96,
+      "y": -0.25,
+      "w": 0.4,
+      "d": 1.8,
+      "z": 0.09823
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 1.87,
+      "y": -0.25,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "name": "Villager house \u00b7 villager-7 \u00b7 fernvale"
+}
