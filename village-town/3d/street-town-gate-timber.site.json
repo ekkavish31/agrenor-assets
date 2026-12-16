@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "pillar",
+      "x": -2.05,
+      "y": 0.0,
+      "w": 1.0,
+      "d": 1.0
+    },
+    {
+      "role": "fence",
+      "x": -3.6,
+      "y": 0.0,
+      "w": 2.0,
+      "d": 0.4
+    },
+    {
+      "role": "pillar",
+      "x": 2.05,
+      "y": 0.0,
+      "w": 1.0,
+      "d": 1.0
+    },
+    {
+      "role": "fence",
+      "x": 3.6,
+      "y": 0.0,
+      "w": 2.0,
+      "d": 0.4
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "glow",
+      "x": -2.05,
+      "y": -0.92,
+      "z": 2.7725,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 2.05,
+      "y": -0.92,
+      "z": 2.7725,
+      "r": 0.5
+    }
+  ],
+  "name": "Street prop \u00b7 town-gate-timber"
+}
