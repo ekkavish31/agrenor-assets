@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "tower",
+      "x": 0,
+      "y": 0,
+      "w": 3.3,
+      "d": 3.3
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 1.94,
+      "y": 0.0,
+      "w": 0.4,
+      "d": 2.0,
+      "z": 0.5545
+    },
+    {
+      "role": "step",
+      "x": 2.32,
+      "y": 0.0,
+      "w": 0.4,
+      "d": 1.9,
+      "z": 0.38815
+    },
+    {
+      "role": "step",
+      "x": 2.7,
+      "y": 0.0,
+      "w": 0.4,
+      "d": 1.8,
+      "z": 0.2218
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.07,
+      "y": 0.0,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "name": "Wall / fence / gate \u00b7 watchtower"
+}

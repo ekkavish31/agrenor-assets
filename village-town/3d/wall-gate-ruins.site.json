@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "pillar",
+      "x": -1.85,
+      "y": 0.0,
+      "w": 0.8,
+      "d": 0.85
+    },
+    {
+      "role": "pillar",
+      "x": 1.85,
+      "y": 0.0,
+      "w": 0.8,
+      "d": 0.85
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "glow",
+      "x": -1.85,
+      "y": -0.45,
+      "z": 0.9981,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": -1.85,
+      "y": -0.45,
+      "z": 1.8853,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 1.85,
+      "y": -0.45,
+      "z": 0.9981,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 1.85,
+      "y": -0.45,
+      "z": 1.8853,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": -0.35,
+      "y": -0.45,
+      "z": 4.3606,
+      "r": 0.5
+    }
+  ],
+  "name": "Wall / fence / gate \u00b7 gate-ruins"
+}
