@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "post",
+      "x": -1.25,
+      "y": -0.85,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "post",
+      "x": -1.25,
+      "y": 0.85,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "post",
+      "x": 1.25,
+      "y": -0.85,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "post",
+      "x": 1.25,
+      "y": 0.85,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "counter",
+      "x": 0.0,
+      "y": -0.55,
+      "w": 2.5,
+      "d": 0.6
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "glow",
+      "x": -1.35,
+      "y": -1.02,
+      "z": 2.1625,
+      "r": 0.5
+    }
+  ],
+  "name": "Trade \u00b7 stall-materials"
+}
