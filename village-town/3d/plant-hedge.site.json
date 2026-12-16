@@ -7,7 +7,7 @@
       "x": 0,
       "y": 0,
       "w": 3.2,
-      "d": 0.96
+      "d": 0.72
     }
   ],
   "floors": [],
@@ -15,7 +15,7 @@
   "canopy": {
     "r": 2.0,
     "z0": 0,
-    "z1": 1.6
+    "z1": 1.0
   },
   "name": "Plant \u00b7 hedge",
   "source": "assets/village-town/decor/hedge-row.webp"
