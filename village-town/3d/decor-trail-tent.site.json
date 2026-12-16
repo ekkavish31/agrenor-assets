@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "tent",
+      "x": 0,
+      "y": 0,
+      "w": 1.7,
+      "d": 2.0
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Decor \u00b7 trail-tent"
+}

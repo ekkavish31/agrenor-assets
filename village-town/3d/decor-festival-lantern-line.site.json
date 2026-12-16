@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "post",
+      "x": -1.8,
+      "y": 0.0,
+      "w": 0.5,
+      "d": 0.5
+    },
+    {
+      "role": "post",
+      "x": 1.8,
+      "y": 0.0,
+      "w": 0.5,
+      "d": 0.5
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "glow",
+      "x": -1.44,
+      "y": 0,
+      "z": 2.6261,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": -0.72,
+      "y": 0,
+      "z": 2.3866,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 0.0,
+      "y": 0,
+      "z": 2.3067,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 0.72,
+      "y": 0,
+      "z": 2.3866,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 1.44,
+      "y": 0,
+      "z": 2.6261,
+      "r": 0.5
+    }
+  ],
+  "name": "Decor \u00b7 festival-lantern-line"
+}

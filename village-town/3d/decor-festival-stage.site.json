@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [],
+  "floors": [
+    {
+      "role": "step",
+      "x": -0.6,
+      "y": -1.55,
+      "w": 1.3,
+      "d": 0.32,
+      "z": 0.45
+    },
+    {
+      "role": "step",
+      "x": -0.6,
+      "y": -1.87,
+      "w": 1.3,
+      "d": 0.32,
+      "z": 0.3
+    },
+    {
+      "role": "step",
+      "x": -0.6,
+      "y": -2.19,
+      "w": 1.3,
+      "d": 0.32,
+      "z": 0.15
+    },
+    {
+      "role": "stage",
+      "x": 0,
+      "y": 0,
+      "w": 3.6,
+      "d": 2.6,
+      "z": 0.6
+    }
+  ],
+  "doors": [],
+  "name": "Decor \u00b7 festival-stage"
+}
