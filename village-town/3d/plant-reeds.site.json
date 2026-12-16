@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [],
+  "floors": [],
+  "doors": [],
+  "canopy": {
+    "r": 1.0,
+    "z0": 0,
+    "z1": 1.8
+  },
+  "name": "Plant \u00b7 reeds",
+  "source": "assets/village-town/nature/w1-reeds.webp"
+}

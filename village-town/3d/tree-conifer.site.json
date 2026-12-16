@@ -12,9 +12,9 @@
   "floors": [],
   "doors": [],
   "canopy": {
-    "r": 2.8,
+    "r": 3.3,
     "z0": 0.7,
-    "z1": 10.5
+    "z1": 10.0
   },
   "name": "Tree \u00b7 conifer",
   "source": "assets/village-town/nature/tree-conifer.webp"

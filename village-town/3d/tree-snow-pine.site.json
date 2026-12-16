@@ -6,15 +6,15 @@
       "role": "trunk",
       "x": 0,
       "y": 0,
-      "r": 0.45
+      "r": 0.47
     }
   ],
   "floors": [],
   "doors": [],
   "canopy": {
-    "r": 2.7,
+    "r": 3.2,
     "z0": 0.8,
-    "z1": 10.5
+    "z1": 10.0
   },
   "name": "Tree \u00b7 snow-pine",
   "source": "assets/village-town/nature/w1-snow-pine.webp"

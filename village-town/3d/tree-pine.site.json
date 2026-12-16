@@ -6,15 +6,15 @@
       "role": "trunk",
       "x": 0,
       "y": 0,
-      "r": 0.45
+      "r": 0.49
     }
   ],
   "floors": [],
   "doors": [],
   "canopy": {
-    "r": 2.9,
-    "z0": 1.8,
-    "z1": 11.0
+    "r": 3.4,
+    "z0": 1.6,
+    "z1": 10.5
   },
   "name": "Tree \u00b7 pine",
   "source": "assets/village-town/nature/pine.webp"
