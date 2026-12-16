@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wheel",
+      "x": 0,
+      "y": 0,
+      "w": 2.2,
+      "d": 1.4
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Decor \u00b7 canal-waterwheel"
+}
