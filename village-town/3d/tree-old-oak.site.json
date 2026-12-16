@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "trunk",
+      "x": 0,
+      "y": 0,
+      "r": 1.15
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "canopy": {
+    "r": 5.4,
+    "z0": 2.4,
+    "z1": 8.6
+  },
+  "name": "Tree \u00b7 old-oak",
+  "source": "assets/village-town/nature/old-oak.webp"
+}

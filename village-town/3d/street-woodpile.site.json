@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "woodpile",
+      "x": 0,
+      "y": 0,
+      "w": 2.0,
+      "d": 1.0
+    },
+    {
+      "role": "block",
+      "x": 1.3,
+      "y": -0.75,
+      "r": 0.3
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Street prop \u00b7 woodpile"
+}

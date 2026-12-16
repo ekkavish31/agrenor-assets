@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "trunk",
+      "x": 0,
+      "y": 0,
+      "r": 0.59
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "canopy": {
+    "r": 4,
+    "z0": 2.2,
+    "z1": 8.0
+  },
+  "name": "Tree \u00b7 round-b",
+  "source": "assets/village-town/nature/tree-round-2.webp"
+}
