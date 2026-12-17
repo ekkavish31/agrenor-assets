@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "fence",
+      "x": 0,
+      "y": 0,
+      "w": 2.0,
+      "d": 0.25
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Wall / fence / gate \u00b7 fence-rail-2"
+}
