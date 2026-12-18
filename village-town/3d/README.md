@@ -3,7 +3,7 @@
 Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `mira_house.py` and `market.py`. Every model here uses the shared atlas in `agrenor-atlas-v1/`: the glTF image URIs are relative, so keep that folder next to the models.
 
 - `building-<recipe>.glb.gz` + `.site.json`: assembled landmarks with collision, steps and door data.
-  Recipes: market-a/b/c · house-hero-a/b · house-mira-a/b · forge-a/b · shop-a · bakery-a · healer-a.
+  Recipes: market-a/b/c · house-hero-b · house-mira-a/b · forge-a/b · shop-a · bakery-a · healer-a.
 - `<group>-<prop>.glb` + `.site.json`: decoration props, each its own asset. Groups: hero, mira, market, kit.
 - `building-villager-<1..8>.glb.gz` + `.site.json`: Fernvale villager houses made by `tools/buildings/villager.py` from `village-town/buildings/npc-house-<1..8>.webp` (house body only).
 - `building-temple-a` and `building-fountain-a`: unique landmarks from `tools/buildings/landmarks.py` (temple approved; the fountain statue is still being reworked). The fountain has no door: its basin blocks the middle.
@@ -26,3 +26,4 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
 - Batch 14 (17 Dec 2026, v98.1509): building-chapel-blue (kit.py); chapel and chapel-north rebuilt with a bell tower (kit `belltower`); log homes building-log-lodge, log-longhouse, log-hut.
 - 17 Dec 2026 (v98.1510): the user retired the old village illustration `v03/village-map.webp` (deleted) and the two models built from it (building-fernvale-hall, building-fernvale-inn). Fernvale 3D now follows the 2D village layout and the prologue pictures.
 - Batch 15 (17 Dec 2026, v98.1511): Fernvale landmarks at the 2D-map size (kit.py): building-market-fv, shop-fv, forge-fv, healer-fv.
+- `building-house-hero-a` (the heroes' home) is built by `tools/buildings/hero_house.py` (part `house`, Hotel V5 detail, 18 Dec 2026), not by a kit recipe. It carries `extras.lamps` (2 lanterns). Its yard props are the `hero-*` files, placed by `HERO_YARD` in the game's `js/town3d/layouts/fernvale.js`.
