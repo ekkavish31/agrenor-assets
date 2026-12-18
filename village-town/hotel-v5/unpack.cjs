@@ -4,7 +4,7 @@ const path = require('node:path')
 const { gunzipSync } = require('node:zlib')
 const { createHash } = require('node:crypto')
 const name = path.join(__dirname, 'Hotel-v5.glb')
-const expected = 'e8e5ba43707b0a9877d73cc67633acc4fe230f8c764c889e1738615650ac3bc4'
+const expected = 'f67ee393bf6374b1adf506c52e1edb1a360344c920b81a63c9cc72d393b7c445'
 function master() {
   const bytes = gunzipSync(fs.readFileSync(name + '.gz'))
   if (createHash('sha256').update(bytes).digest('hex') !== expected)
