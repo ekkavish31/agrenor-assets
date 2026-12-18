@@ -46,5 +46,21 @@
       "r": 0.86
     }
   ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 1.0,
+      "y": 2.2,
+      "z": 8.2066,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 3.07,
+      "y": 2.65,
+      "z": 2.8279,
+      "r": 0.5
+    }
+  ],
   "name": "Villager house \u00b7 villager-1 \u00b7 fernvale"
 }
