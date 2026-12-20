@@ -28,3 +28,7 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
 - Batch 15 (17 Dec 2026, v98.1511): Fernvale landmarks at the 2D-map size (kit.py): building-market-fv, shop-fv, forge-fv, healer-fv.
 - Hotel-level pass (18 Dec 2026): foliage atlas v3 (`agrenor-foliage-v3/foliage.png`, 2048×3584: v2 plus a row of painted cells, oak clump · light clump · pine tier · fir tier; v2 removed). Every tree and plant rebuilt against v3: broadleaf crowns are clumps of lobed leaves lit warm yellow-green from the upper left with cool blue-green undersides like the 2D paintings, pines are lit tiers, trunks flare into long roots with grass at the foot. `building-villager-1…8` rebuilt: the two sides the paintings never show now have half-timber, shuttered four-pane windows and a downpipe; all windows four-pane like the paintings; plaster in half-metre quads; site.json carries chimney smoke and lamp glow (`fx`).
 - `building-house-hero-a` (the heroes' home) is built by `tools/buildings/hero_house.py` (part `house`, Hotel V5 detail, 18 Dec 2026), not by a kit recipe. It carries `extras.lamps` (2 lanterns). Its yard props are the `hero-*` files, placed by `HERO_YARD` in the game's `js/town3d/layouts/fernvale.js`.
+
+## Guilds per town (19 Dec 2026)
+
+- `building-guild-lakenhold` (Chorasa guild headquarters) and `building-guild-thornwatch` (Thornwatch guild lodge): made by the game repo's `.claude/skills/create-agrenor-building/scripts/guild.py <recipe>` with `AGRENOR_ATLAS=agrenor-atlas-v1`. Fernvale keeps `village-town/guild-v1/Guild-v1.glb.gz`.
