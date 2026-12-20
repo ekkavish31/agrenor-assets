@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "kiln",
+      "x": 0,
+      "y": 0,
+      "r": 1.3
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 0,
+      "y": 0,
+      "z": 1.4971,
+      "r": 0.3
+    }
+  ],
+  "name": "Forge yard prop \u00b7 kiln"
+}
