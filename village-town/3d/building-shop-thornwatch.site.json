@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0,
+      "y": 0,
+      "w": 7.6000000000000005,
+      "d": 5.800000000000001
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": -1.5,
+      "y": -3.32,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    },
+    {
+      "role": "back",
+      "x": -2.2,
+      "y": 3.32,
+      "nx": 0,
+      "ny": 1,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -3.95,
+      "y": 0.0,
+      "z": 7.1198,
+      "r": 0.4
+    },
+    {
+      "type": "glow",
+      "x": -2.4,
+      "y": -3.32,
+      "z": 2.4398,
+      "r": 0.5
+    }
+  ],
+  "plot": {
+    "fence": {
+      "type": "rail",
+      "shape": "front"
+    },
+    "lot": {
+      "surf": "earth",
+      "apron": "mulch",
+      "edge": "logs"
+    },
+    "size": [
+      10,
+      9
+    ]
+  },
+  "yard": [
+    [
+      "shop-thornwatch-pelt-rack",
+      -3.2,
+      3.6,
+      0
+    ],
+    [
+      "street-woodpile",
+      3.6,
+      2.0,
+      1.57
+    ],
+    [
+      "decor-trail-bedroll-pack",
+      1.6,
+      3.7,
+      0
+    ],
+    [
+      "hero-chopping-stumps",
+      -4.6,
+      0.4,
+      0
+    ]
+  ],
+  "name": "Item shop \u00b7 thornwatch"
+}
