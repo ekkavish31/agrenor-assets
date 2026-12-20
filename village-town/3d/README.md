@@ -33,3 +33,8 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
 ## Guilds per town (19 Dec 2026)
 
 - `building-guild-lakenhold` (Chorasa guild headquarters) and `building-guild-thornwatch` (Thornwatch guild lodge): made by the game repo's `.claude/skills/create-agrenor-building/scripts/guild.py <recipe>` with `AGRENOR_ATLAS=agrenor-atlas-v1`. Fernvale keeps `village-town/guild-v1/Guild-v1.glb.gz`.
+
+## Temples per town (20 Dec 2026, v98.1529)
+
+- `building-temple-a` (Fernvale, rebuilt to Hotel V5 detail from the 2D painting), `building-temple-lakenhold` (golden-dome basilica with twin onion towers and apse) and `building-temple-northgate` (granite pass temple with a spire tower, lancets and braziers): made by the game repo's `tools/buildings/temples.py <recipe>` (`fernvale`, `lakenhold`, `northgate`) with `AGRENOR_ATLAS=agrenor-atlas-v1`.
+- Yard props `temple-herb-altar`, `temple-lake-pool`, `temple-lake-obelisk`, `temple-frost-brazier`, `temple-prayer-cairn`: `temples.py prop <name>`. Each temple's fence, plot and yard list is in the game's `js/asset-catalog-3d.js` (`only: [town]`).
