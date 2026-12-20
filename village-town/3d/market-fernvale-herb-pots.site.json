@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "pot",
+      "x": 0.0,
+      "y": 0.15,
+      "r": 0.4
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Fernvale market (\u0e15\u0e25\u0e32\u0e14\u0e40\u0e1f\u0e34\u0e23\u0e4c\u0e19\u0e40\u0e27\u0e25) \u00b7 herb-pots"
+}

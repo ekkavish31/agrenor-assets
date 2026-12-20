@@ -28,3 +28,12 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
 - Batch 15 (17 Dec 2026, v98.1511): Fernvale landmarks at the 2D-map size (kit.py): building-market-fv, shop-fv, forge-fv, healer-fv.
 - Hotel-level pass (18 Dec 2026): foliage atlas v3 (`agrenor-foliage-v3/foliage.png`, 2048×3584: v2 plus a row of painted cells, oak clump · light clump · pine tier · fir tier; v2 removed). Every tree and plant rebuilt against v3: broadleaf crowns are clumps of lobed leaves lit warm yellow-green from the upper left with cool blue-green undersides like the 2D paintings, pines are lit tiers, trunks flare into long roots with grass at the foot. `building-villager-1…8` rebuilt: the two sides the paintings never show now have half-timber, shuttered four-pane windows and a downpipe; all windows four-pane like the paintings; plaster in half-metre quads; site.json carries chimney smoke and lamp glow (`fx`).
 - `building-house-hero-a` (the heroes' home) is built by `tools/buildings/hero_house.py` (part `house`, Hotel V5 detail, 18 Dec 2026), not by a kit recipe. It carries `extras.lamps` (2 lanterns). Its yard props are the `hero-*` files, placed by `HERO_YARD` in the game's `js/town3d/layouts/fernvale.js`.
+- Markets (20 Dec 2026): `tools/buildings/market_hall.py <recipe>` (Hotel V5 parts, shared atlas). `building-market-fv` is rebuilt from the
+  painting `village-town/market.webp` (replaces the kit recipe market-fv). One market of its own per town that keeps one, each with a
+  different plan, roof, plot and yard: `building-market-haven` (quay fish hall on a boardwalk, hoist), `-nirasa` (arcaded lake trade hall,
+  hipped roof, cargo hoist), `-nolasa` (caravan barn with trade tents), `-palasa` (grain exchange on columns, bell cupola), `-nulasa`
+  (log fur lodge on a stone plinth, gallery), `-lakenhold` (royal stone hall, crow-stepped gable, clock tower). Their yard props are
+  `market-<town>-<prop>.glb` (fernvale: fruit-crates, flower-crate, grain-sacks, barrel, crate-stack, chalkboard, herb-pots · haven:
+  net-rack, rowboat, fish-crates, rope-coil, lobster-pots · nirasa: cargo-net, jar-rack, bales, hand-cart · nolasa: caravan, hay-bales,
+  trough, spice-sacks · palasa: balance, sack-stack, wine-barrels, veg-cart, pumpkins · nulasa: fur-frame, sledge, firewood, ingot-crates ·
+  lakenhold: money-changer, flower-stand, crest-board, crate-cart). site.json of a market carries `plot` and `yard`.
