@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 5.5,
+      "d": 6.1
+    },
+    {
+      "role": "wall",
+      "x": 3.05,
+      "y": 1.25,
+      "w": 1.0,
+      "d": 2.1
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 3.09,
+      "y": -1.3,
+      "w": 0.4,
+      "d": 2.0,
+      "z": 0.5545
+    },
+    {
+      "role": "step",
+      "x": 3.47,
+      "y": -1.3,
+      "w": 0.4,
+      "d": 1.9,
+      "z": 0.38815
+    },
+    {
+      "role": "step",
+      "x": 3.85,
+      "y": -1.3,
+      "w": 0.4,
+      "d": 1.8,
+      "z": 0.2218
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 3.22,
+      "y": -1.3,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.5,
+      "y": 1.3,
+      "z": 10.0121,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 3.22,
+      "y": -0.3,
+      "z": 2.6616,
+      "r": 0.5
+    }
+  ],
+  "name": "Regional villager house \u00b7 tal-bay"
+}

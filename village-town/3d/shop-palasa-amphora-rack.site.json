@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "rack",
+      "x": 0,
+      "y": 0,
+      "w": 2.1,
+      "d": 0.6
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Item shop prop \u00b7 palasa \u00b7 amphora-rack"
+}
