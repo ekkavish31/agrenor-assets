@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0,
+      "y": 0,
+      "w": 8.1,
+      "d": 6.7
+    },
+    {
+      "role": "post",
+      "x": -3.6,
+      "y": -4.7,
+      "w": 0.35,
+      "d": 0.35
+    },
+    {
+      "role": "post",
+      "x": -0.9,
+      "y": -4.7,
+      "w": 0.35,
+      "d": 0.35
+    },
+    {
+      "role": "post",
+      "x": 0.9,
+      "y": -4.7,
+      "w": 0.35,
+      "d": 0.35
+    },
+    {
+      "role": "post",
+      "x": 3.6,
+      "y": -4.7,
+      "w": 0.35,
+      "d": 0.35
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 0.0,
+      "y": -3.82,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    },
+    {
+      "role": "side",
+      "x": 4.52,
+      "y": 1.6,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "glow",
+      "x": -1.1,
+      "y": -4.0,
+      "z": 2.1625,
+      "r": 0.7
+    },
+    {
+      "type": "smoke",
+      "x": 2.4,
+      "y": 0.9,
+      "z": 9.7814,
+      "r": 0.45
+    },
+    {
+      "type": "glow",
+      "x": 1.0,
+      "y": -3.82,
+      "z": 2.5507,
+      "r": 0.5
+    }
+  ],
+  "plot": {
+    "fence": {
+      "type": "wood",
+      "shape": "court"
+    },
+    "lot": {
+      "surf": "gravel",
+      "apron": "slate",
+      "edge": "stones"
+    },
+    "size": [
+      11,
+      10
+    ]
+  },
+  "yard": [
+    [
+      "kit-ore-cart",
+      -3.8,
+      4.2,
+      0.3
+    ],
+    [
+      "shop-deepcairn-tool-rack",
+      3.4,
+      3.9,
+      0
+    ],
+    [
+      "shop-deepcairn-oil-barrels",
+      1.3,
+      3.9,
+      0
+    ],
+    [
+      "war-supply-crates",
+      -4.8,
+      -1.0,
+      1.57
+    ]
+  ],
+  "name": "Item shop \u00b7 deepcairn"
+}

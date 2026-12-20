@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0,
+      "y": 0,
+      "w": 11.3,
+      "d": 7.3
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": -3.0,
+      "y": -4.12,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    }
+  ],
+  "plot": {
+    "fence": {
+      "type": "stone",
+      "shape": "court"
+    },
+    "lot": {
+      "surf": "earth",
+      "apron": "brick",
+      "edge": "stones"
+    },
+    "size": [
+      13,
+      11
+    ]
+  },
+  "yard": [
+    [
+      "trade-caravan-wagon",
+      -4.6,
+      4.8,
+      0.2
+    ],
+    [
+      "shop-nolasa-spice-sacks",
+      2.0,
+      4.0,
+      0
+    ],
+    [
+      "street-hay-bales",
+      5.2,
+      2.6,
+      1.2
+    ],
+    [
+      "trade-scales-table",
+      -0.6,
+      4.2,
+      0
+    ]
+  ],
+  "fx": [
+    {
+      "type": "glow",
+      "x": -0.9,
+      "y": -4.12,
+      "z": 2.8834,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 0.9,
+      "y": -4.12,
+      "z": 2.8834,
+      "r": 0.5
+    }
+  ],
+  "name": "Item shop \u00b7 nolasa"
+}

@@ -6,6 +6,7 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
   Recipes: market-a/b/c · house-hero-b · house-mira-a/b · forge-a/b · shop-a · bakery-a · healer-a.
 - `<group>-<prop>.glb` + `.site.json`: decoration props, each its own asset. Groups: hero, mira, market, kit.
 - `building-villager-<1..8>.glb.gz` + `.site.json`: Fernvale villager houses made by `tools/buildings/villager.py` from `village-town/buildings/npc-house-<1..8>.webp` (house body only).
+- `building-{ura,nol,nir,pal,nul,tal}-*.glb.gz` + `.site.json` (20 Dec 2026): regional villager houses made by `tools/buildings/regional_houses.py` for the realms that had no homes of their own (Urathal thatch on river-stone plinths, Noluth honey brick with flat roofs, Nirtal clapboard and piles, Palfren tall lime-wash with hoists, Nuleth granite and logs under steep snowy slate) plus two Talchor shapes (pair cottage, bay-window cottage). Body only, every side finished, shared atlas `agrenor-atlas-v1`.
 - `building-temple-a` and `building-fountain-a`: unique landmarks from `tools/buildings/landmarks.py` (temple approved; the fountain statue is still being reworked). The fountain has no door: its basin blocks the middle.
 - Kit props now include the signature yard props (anvil, quench barrel, coal pile, ore cart, braziers, statue, offering table, flour sacks, display / bread tables, herb pots, street lamp, flower bed) and the standing signs `kit-sign-<type>`.
 - `street-<prop>.glb` + `.site.json`: common street goods from `village-town/decor/*.webp` made by `tools/buildings/street.py` (well, notice-board, signpost, woodpile, cart, hay-bales, rain-barrel, wheelbarrow), on the shared atlas.
@@ -42,3 +43,8 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
 ## Guilds per town (19 Dec 2026)
 
 - `building-guild-lakenhold` (Chorasa guild headquarters) and `building-guild-thornwatch` (Thornwatch guild lodge): made by the game repo's `.claude/skills/create-agrenor-building/scripts/guild.py <recipe>` with `AGRENOR_ATLAS=agrenor-atlas-v1`. Fernvale keeps `village-town/guild-v1/Guild-v1.glb.gz`.
+
+## Temples per town (20 Dec 2026, v98.1529)
+
+- `building-temple-a` (Fernvale, rebuilt to Hotel V5 detail from the 2D painting), `building-temple-lakenhold` (golden-dome basilica with twin onion towers and apse) and `building-temple-northgate` (granite pass temple with a spire tower, lancets and braziers): made by the game repo's `tools/buildings/temples.py <recipe>` (`fernvale`, `lakenhold`, `northgate`) with `AGRENOR_ATLAS=agrenor-atlas-v1`.
+- Yard props `temple-herb-altar`, `temple-lake-pool`, `temple-lake-obelisk`, `temple-frost-brazier`, `temple-prayer-cairn`: `temples.py prop <name>`. Each temple's fence, plot and yard list is in the game's `js/asset-catalog-3d.js` (`only: [town]`).
