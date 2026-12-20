@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.4,
+      "y": 0.0,
+      "w": 4.3,
+      "d": 6.3
+    }
+  ],
+  "floors": [
+    {
+      "role": "floor",
+      "x": 2.4,
+      "y": 0.0,
+      "w": 1.6,
+      "d": 6.0,
+      "z": 0.7763
+    },
+    {
+      "role": "step",
+      "x": 3.4,
+      "y": -0.2,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.5545
+    },
+    {
+      "role": "step",
+      "x": 3.78,
+      "y": -0.2,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.3327
+    },
+    {
+      "role": "step",
+      "x": 4.16,
+      "y": -0.2,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.1109
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.22,
+      "y": -0.2,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.4,
+      "y": 1.6,
+      "z": 7.9848,
+      "r": 0.3
+    }
+  ],
+  "name": "Regional villager house \u00b7 ura-veranda"
+}

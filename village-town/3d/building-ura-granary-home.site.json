@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0.0,
+      "y": 1.5,
+      "w": 5.1,
+      "d": 4.5
+    },
+    {
+      "role": "barrel",
+      "x": -1.7,
+      "y": -3.6,
+      "r": 0.35
+    },
+    {
+      "role": "barrel",
+      "x": -1.7,
+      "y": -1.6,
+      "r": 0.35
+    },
+    {
+      "role": "barrel",
+      "x": 0.0,
+      "y": -3.6,
+      "r": 0.35
+    },
+    {
+      "role": "barrel",
+      "x": 0.0,
+      "y": -1.6,
+      "r": 0.35
+    },
+    {
+      "role": "barrel",
+      "x": 1.7,
+      "y": -3.6,
+      "r": 0.35
+    },
+    {
+      "role": "barrel",
+      "x": 1.7,
+      "y": -1.6,
+      "r": 0.35
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": -1.3,
+      "y": -0.95,
+      "w": 1.6,
+      "d": 0.38,
+      "z": 0.7763
+    },
+    {
+      "role": "step",
+      "x": -1.3,
+      "y": -1.31,
+      "w": 1.6,
+      "d": 0.38,
+      "z": 0.5545
+    },
+    {
+      "role": "step",
+      "x": -1.3,
+      "y": -1.67,
+      "w": 1.6,
+      "d": 0.38,
+      "z": 0.3327
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": -1.3,
+      "y": -1.22,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 1.4,
+      "y": 2.4,
+      "z": 8.5393,
+      "r": 0.3
+    }
+  ],
+  "name": "Regional villager house \u00b7 ura-granary-home"
+}

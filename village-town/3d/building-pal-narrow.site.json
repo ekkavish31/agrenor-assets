@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 4.1,
+      "d": 7.1
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": -0.8,
+      "y": -4.02,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.0,
+      "y": 2.4,
+      "z": 13.2581,
+      "r": 0.3
+    }
+  ],
+  "name": "Regional villager house \u00b7 pal-narrow"
+}
