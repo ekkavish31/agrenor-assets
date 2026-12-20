@@ -37,3 +37,8 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
   net-rack, rowboat, fish-crates, rope-coil, lobster-pots · nirasa: cargo-net, jar-rack, bales, hand-cart · nolasa: caravan, hay-bales,
   trough, spice-sacks · palasa: balance, sack-stack, wine-barrels, veg-cart, pumpkins · nulasa: fur-frame, sledge, firewood, ingot-crates ·
   lakenhold: money-changer, flower-stand, crest-board, crate-cart). site.json of a market carries `plot` and `yard`.
+
+
+## Guilds per town (19 Dec 2026)
+
+- `building-guild-lakenhold` (Chorasa guild headquarters) and `building-guild-thornwatch` (Thornwatch guild lodge): made by the game repo's `.claude/skills/create-agrenor-building/scripts/guild.py <recipe>` with `AGRENOR_ATLAS=agrenor-atlas-v1`. Fernvale keeps `village-town/guild-v1/Guild-v1.glb.gz`.
