@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0,
+      "y": 0,
+      "w": 7.3,
+      "d": 6.5
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 0.0,
+      "y": -3.6,
+      "w": 2.0,
+      "d": 1.0,
+      "z": 0.16635
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 0.0,
+      "y": -3.72,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    },
+    {
+      "role": "side",
+      "x": 4.12,
+      "y": -1.6,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 2.9,
+      "y": 0.4,
+      "z": 14.8828,
+      "r": 0.35
+    },
+    {
+      "type": "glow",
+      "x": -0.95,
+      "y": -3.72,
+      "z": 2.7725,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 0.95,
+      "y": -3.72,
+      "z": 2.7725,
+      "r": 0.5
+    }
+  ],
+  "plot": {
+    "fence": {
+      "type": "iron",
+      "shape": "front"
+    },
+    "lot": {
+      "surf": "flag",
+      "apron": "cobble",
+      "edge": "kerb"
+    },
+    "size": [
+      9,
+      10
+    ]
+  },
+  "yard": [
+    [
+      "kit-street-lamp",
+      -3.3,
+      3.6,
+      0
+    ],
+    [
+      "garden-stone-planter",
+      2.9,
+      3.4,
+      0
+    ],
+    [
+      "shop-lakenhold-display-cart",
+      0.8,
+      4.4,
+      0
+    ],
+    [
+      "decor-banner-pole",
+      -1.8,
+      3.9,
+      0
+    ]
+  ],
+  "name": "Item shop \u00b7 lakenhold"
+}

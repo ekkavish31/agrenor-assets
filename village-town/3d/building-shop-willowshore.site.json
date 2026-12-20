@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0,
+      "y": 0,
+      "w": 6.5,
+      "d": 8.5
+    },
+    {
+      "role": "post",
+      "x": -3.1,
+      "y": -6.1,
+      "w": 0.3,
+      "d": 0.3
+    },
+    {
+      "role": "post",
+      "x": -1.03333,
+      "y": -6.1,
+      "w": 0.3,
+      "d": 0.3
+    },
+    {
+      "role": "post",
+      "x": 1.03333,
+      "y": -6.1,
+      "w": 0.3,
+      "d": 0.3
+    },
+    {
+      "role": "post",
+      "x": 3.1,
+      "y": -6.1,
+      "w": 0.3,
+      "d": 0.3
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 0.0,
+      "y": -5.2,
+      "w": 6.2,
+      "d": 2.2,
+      "z": 0.45
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 0.0,
+      "y": -4.72,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    },
+    {
+      "role": "side",
+      "x": 3.72,
+      "y": 3.0,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 1.6,
+      "y": 2.2,
+      "z": 8.251,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": -1.0,
+      "y": -6.22,
+      "z": 2.6616,
+      "r": 0.5
+    }
+  ],
+  "plot": {
+    "fence": {
+      "type": "picket",
+      "shape": "front"
+    },
+    "lot": {
+      "surf": "sand",
+      "apron": "gravel",
+      "edge": "stones"
+    },
+    "size": [
+      10,
+      12
+    ]
+  },
+  "yard": [
+    [
+      "trade-fish-rack",
+      -3.4,
+      4.6,
+      0
+    ],
+    [
+      "shop-willowshore-net-post",
+      3.3,
+      4.4,
+      0
+    ],
+    [
+      "decor-rowboat",
+      5.2,
+      1.0,
+      1.57
+    ],
+    [
+      "hero-barrel",
+      2.0,
+      3.9,
+      0
+    ],
+    [
+      "hero-sack",
+      -1.5,
+      3.6,
+      0
+    ]
+  ],
+  "name": "Item shop \u00b7 willowshore"
+}
