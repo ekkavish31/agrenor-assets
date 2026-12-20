@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "trunk",
+      "x": 0,
+      "y": 0,
+      "r": 0.32
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "canopy": {
+    "r": 1.8,
+    "z0": 0.35,
+    "z1": 5.2
+  },
+  "name": "Tree \u00b7 snow-fir-young",
+  "source": "procedural (no 2D picture)"
+}

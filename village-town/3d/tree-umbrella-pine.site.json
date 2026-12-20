@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "trunk",
+      "x": 0,
+      "y": 0,
+      "r": 0.57
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "canopy": {
+    "r": 4.4,
+    "z0": 5.4,
+    "z1": 9.3
+  },
+  "name": "Tree \u00b7 umbrella-pine",
+  "source": "procedural (no 2D picture)"
+}
