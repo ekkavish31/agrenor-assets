@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "trunk",
+      "x": 0,
+      "y": 0,
+      "r": 0.65
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "canopy": {
+    "r": 5.0,
+    "z0": 3.6,
+    "z1": 10.1
+  },
+  "name": "Tree \u00b7 elm",
+  "source": "procedural (no 2D picture)"
+}
