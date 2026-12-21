@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "boat",
+      "x": 0,
+      "y": 0,
+      "w": 3.4,
+      "d": 1.3
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Phalfren harbour fish market (\u0e15\u0e25\u0e32\u0e14\u0e1b\u0e25\u0e32\u0e17\u0e48\u0e32\u0e40\u0e23\u0e37\u0e2d\u0e1f\u0e32\u0e25\u0e40\u0e1f\u0e23\u0e19) \u00b7 rowboat"
+}

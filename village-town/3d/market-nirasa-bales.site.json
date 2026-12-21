@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "bale",
+      "x": 0,
+      "y": 0,
+      "w": 1.4,
+      "d": 1.0
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Nirasa lake trade hall (\u0e2b\u0e2d\u0e04\u0e49\u0e32\u0e17\u0e30\u0e40\u0e25\u0e2a\u0e32\u0e1a\u0e40\u0e19\u0e35\u0e22\u0e23\u0e32\u0e0b\u0e32) \u00b7 bales"
+}
