@@ -7,6 +7,7 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
 - `<group>-<prop>.glb` + `.site.json`: decoration props, each its own asset. Groups: hero, mira, market, kit.
 - `building-villager-<1..8>.glb.gz` + `.site.json`: Fernvale villager houses made by `tools/buildings/villager.py` from `village-town/buildings/npc-house-<1..8>.webp` (house body only).
 - `building-{ura,nol,nir,pal,nul,tal}-*.glb.gz` + `.site.json` (20 Dec 2026): regional villager houses made by `tools/buildings/regional_houses.py` for the realms that had no homes of their own (Urathal thatch on river-stone plinths, Noluth honey brick with flat roofs, Nirtal clapboard and piles, Palfren tall lime-wash with hoists, Nuleth granite and logs under steep snowy slate) plus two Talchor shapes (pair cottage, bay-window cottage). Body only, every side finished, shared atlas `agrenor-atlas-v1`.
+- `building-fountain-<map>` (v98.1530, 20 Dec 2026): one square fountain per town map (12 towns + the capitals' districts, e.g. `building-fountain-haven-hall`), built by `tools/buildings/fountains.py <map>` (statues carved by `sculpt.py` + `statues.py`); `js/town3d/fountains.js` picks the model, plaza paving and ring decor per map. `building-fountain-a` is the old Fernvale fountain, kept for old plans.
 - `building-temple-a` and `building-fountain-a`: unique landmarks from `tools/buildings/landmarks.py` (temple approved; the fountain statue is still being reworked). The fountain has no door: its basin blocks the middle.
 - Kit props now include the signature yard props (anvil, quench barrel, coal pile, ore cart, braziers, statue, offering table, flour sacks, display / bread tables, herb pots, street lamp, flower bed) and the standing signs `kit-sign-<type>`.
 - `street-<prop>.glb` + `.site.json`: common street goods from `village-town/decor/*.webp` made by `tools/buildings/street.py` (well, notice-board, signpost, woodpile, cart, hay-bales, rain-barrel, wheelbarrow), on the shared atlas.
@@ -39,6 +40,8 @@ Made by `tools/buildings/kit.py` in the code repo, along with `hero_house.py`, `
   trough, spice-sacks · palasa: balance, sack-stack, wine-barrels, veg-cart, pumpkins · nulasa: fur-frame, sledge, firewood, ingot-crates ·
   lakenhold: money-changer, flower-stand, crest-board, crate-cart). site.json of a market carries `plot` and `yard`.
 
+
+- Healer houses (20 Dec 2026): `tools/buildings/healer.py <recipe>` in the code repo, Hotel V5 detail, one building per town that has a healer (docs/ART-SETTLEMENTS-GAZETTEER-TH.md). `building-healer-fv` = Fernvale's gothic chapel infirmary from `village-town/healer.webp` (cream ashlar, teal slate, gilt pinnacles, stained glass, flèche); `building-healer-lakenhold` = the capital's two-storey royal hospital (loggia, cupola); `building-willowshore-infirmary` = rebuilt from `buildings/towns/willowshore-infirmary.webp` (whitewashed timber hall with three canvas wards); `building-healer-northgate` = low stone garrison infirmary with end chimneys and a stretcher shed; `building-healer-nirasa` = harbour clinic on piles with a verandah. Each site.json carries `plot` (size, boundary, surface, gate, yard layout). Yard props are `healer-<town>-<prop>.glb` (sign, planters, carts, laundry line, sled, rowboat …).
 
 ## Guilds per town (19 Dec 2026)
 

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "post",
+      "x": 0,
+      "y": 0,
+      "w": 0.3,
+      "d": 0.3
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Forge yard prop \u00b7 buoy"
+}

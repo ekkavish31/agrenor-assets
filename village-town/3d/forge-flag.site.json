@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "post",
+      "x": 0,
+      "y": 0,
+      "w": 0.3,
+      "d": 0.3
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "cloth",
+      "x": 0.55,
+      "y": 0.0,
+      "z": 3.9924,
+      "w": 1.0,
+      "h": 0.9,
+      "faces": [
+        32,
+        68
+      ]
+    }
+  ],
+  "name": "Forge yard prop \u00b7 flag"
+}

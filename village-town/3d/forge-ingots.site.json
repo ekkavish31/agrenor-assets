@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "crate",
+      "x": 0.3,
+      "y": 0.0,
+      "w": 1.4,
+      "d": 0.9
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Forge yard prop \u00b7 ingots"
+}

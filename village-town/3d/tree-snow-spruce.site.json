@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "trunk",
+      "x": 0,
+      "y": 0,
+      "r": 0.47
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "canopy": {
+    "r": 2.4,
+    "z0": 0.6,
+    "z1": 12.0
+  },
+  "name": "Tree \u00b7 snow-spruce",
+  "source": "procedural (no 2D picture)"
+}
