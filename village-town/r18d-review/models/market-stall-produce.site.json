@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "post",
+      "x": -1.2,
+      "y": -0.8,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "post",
+      "x": -1.2,
+      "y": 0.8,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "post",
+      "x": 1.2,
+      "y": -0.8,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "post",
+      "x": 1.2,
+      "y": 0.8,
+      "w": 0.24,
+      "d": 0.24
+    },
+    {
+      "role": "counter",
+      "x": 0.0,
+      "y": -0.5,
+      "w": 2.4,
+      "d": 0.6
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Market prop · stall-produce"
+}
