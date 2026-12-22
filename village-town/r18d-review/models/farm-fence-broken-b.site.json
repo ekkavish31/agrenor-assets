@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "post",
+      "x": -2,
+      "y": 0,
+      "w": 0.2,
+      "d": 0.2
+    },
+    {
+      "role": "post",
+      "x": -1,
+      "y": 0,
+      "w": 0.2,
+      "d": 0.2
+    },
+    {
+      "role": "post",
+      "x": 1,
+      "y": 0,
+      "w": 0.2,
+      "d": 0.2
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Fernvale home farm · farm-fence-broken-b"
+}

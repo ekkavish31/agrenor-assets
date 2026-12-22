@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "logs",
+   "x": -0.12,
+   "y": 0.14,
+   "w": 1.5,
+   "d": 0.72
+  },
+  {
+   "role": "stump",
+   "x": 0.52,
+   "y": -0.36,
+   "r": 0.24
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · woodpile"
+}
