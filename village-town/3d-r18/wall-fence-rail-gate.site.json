@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"post","x":-2.1,"y":0.0,"w":0.26,"d":0.26},{"role":"post","x":2.1,"y":0.0,"w":0.26,"d":0.26},{"role":"gate-leaf","x":-2.0,"y":1.96,"w":0.12,"d":3.92}],"floors":[],"doors":[],"name":"Wall / fence / gate · fence-rail-gate"}
