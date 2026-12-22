@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "rock",
+      "x": 0,
+      "y": 0,
+      "r": 0.45
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Fernvale home farm · farm-rocks"
+}
