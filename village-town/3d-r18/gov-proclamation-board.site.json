@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"board","x":0,"y":0,"w":2.4,"d":0.6}],"floors":[],"doors":[],"fx":[{"type":"glow","x":1.15,"y":-0.5,"z":2.0516,"r":0.5}],"name":"Governance · proclamation-board"}

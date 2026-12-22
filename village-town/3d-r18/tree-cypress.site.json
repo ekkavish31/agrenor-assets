@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"trunk","x":0,"y":0,"r":0.41}],"floors":[],"doors":[],"canopy":{"r":1.35,"z0":0.35,"z1":9.0},"name":"Tree · cypress","source":"procedural (no 2D picture)"}
