@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"pillar","x":-1.22,"y":0.0,"w":0.85,"d":0.85},{"role":"pillar","x":1.22,"y":0.0,"w":0.85,"d":0.85}],"floors":[],"doors":[],"name":"Wall / fence / gate · stone-wall-low-gate"}

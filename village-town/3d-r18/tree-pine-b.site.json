@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"trunk","x":0,"y":0,"r":0.45}],"floors":[],"doors":[],"canopy":{"r":3.1,"z0":1.1,"z1":10.0},"name":"Tree · pine-b","source":"assets/village-town/props/pine-tree.webp"}
