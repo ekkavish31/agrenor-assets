@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "stall",
+   "x": 0,
+   "y": 0,
+   "w": 2.65,
+   "d": 1.3
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -1.0,
+   "y": -0.1425,
+   "z": 1.3366,
+   "r": 0.5
+  },
+  {
+   "type": "glow",
+   "x": -0.66,
+   "y": -0.2225,
+   "z": 1.2767,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · stall-gold"
+}

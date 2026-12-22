@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "stall",
+   "x": 0,
+   "y": 0,
+   "w": 3.0500000000000003,
+   "d": 1.5
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -1.66,
+   "y": -0.72,
+   "z": 1.6413,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · stall-red"
+}

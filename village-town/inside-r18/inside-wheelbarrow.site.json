@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "barrow",
+   "x": -0.12,
+   "y": 0.0,
+   "w": 1.75,
+   "d": 0.66
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · wheelbarrow"
+}
