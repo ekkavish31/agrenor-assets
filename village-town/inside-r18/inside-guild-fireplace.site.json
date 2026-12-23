@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "hearth",
+   "x": 0.0,
+   "y": -0.1,
+   "w": 2.56,
+   "d": 1.15
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": 0,
+   "y": -0.1,
+   "z": 0.8317,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · guild-fireplace"
+}

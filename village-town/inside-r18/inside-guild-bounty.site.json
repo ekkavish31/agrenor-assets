@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "board",
+   "x": 0,
+   "y": 0,
+   "w": 2.3000000000000003,
+   "d": 0.86
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": 1.07,
+   "y": -0.34,
+   "z": 1.7079,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · guild-bounty"
+}
