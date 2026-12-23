@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "boat",
+      "x": 0,
+      "y": 0,
+      "w": 7.4,
+      "d": 2.6
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Agrenor town landscape · scape-barge"
+}
