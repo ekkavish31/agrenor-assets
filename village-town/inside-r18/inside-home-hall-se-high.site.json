@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -2.1643,
+   "y": -0.46,
+   "z": 2.5562,
+   "r": 0.5
+  },
+  {
+   "type": "glow",
+   "x": 2.1643,
+   "y": -0.46,
+   "z": 2.5562,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · home-hall-se-high"
+}

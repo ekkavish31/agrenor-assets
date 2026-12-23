@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "hearth",
+   "x": 0.42,
+   "y": 0.0,
+   "w": 2.3000000000000003,
+   "d": 1.6
+  },
+  {
+   "role": "bellows",
+   "x": -1.13,
+   "y": 0.0,
+   "w": 0.7,
+   "d": 0.7
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "fire",
+   "x": 0.42,
+   "y": 0.0,
+   "z": 1.1644,
+   "r": 0.42
+  }
+ ],
+ "name": "inside · forge-furnace"
+}
