@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "tub",
+   "x": 0,
+   "y": 0,
+   "w": 0.66,
+   "d": 0.66
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · inn-tub"
+}

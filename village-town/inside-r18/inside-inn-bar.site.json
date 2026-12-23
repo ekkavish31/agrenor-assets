@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "counter",
+   "x": 0,
+   "y": 0,
+   "w": 6.94,
+   "d": 1.1400000000000001
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -3.12,
+   "y": 0.06,
+   "z": 1.6557,
+   "r": 0.5
+  },
+  {
+   "type": "glow",
+   "x": 3.12,
+   "y": 0.06,
+   "z": 1.6557,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · inn-bar"
+}
