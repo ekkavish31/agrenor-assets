@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "boat",
+      "x": 0,
+      "y": 0,
+      "w": 7.8,
+      "d": 3.2
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "glow",
+      "x": 3.0,
+      "y": -0.22,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Agrenor town landscape · scape-ferry"
+}
