@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "table",
+   "x": 0,
+   "y": 0,
+   "w": 1.22,
+   "d": 1.22
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": 0.44,
+   "y": 0.4,
+   "z": 1.1689,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · home-table"
+}
