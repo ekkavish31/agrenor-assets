@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "counter",
+   "x": 0,
+   "y": 0,
+   "w": 3.04,
+   "d": 0.98
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -1.32,
+   "y": 0.22,
+   "z": 1.5171,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · guild-contracts"
+}

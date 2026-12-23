@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -4.9581,
+   "y": -0.4,
+   "z": 3.0941,
+   "r": 0.5
+  },
+  {
+   "type": "glow",
+   "x": 1.6527,
+   "y": -0.4,
+   "z": 3.0941,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · guild-hall-se-high"
+}
