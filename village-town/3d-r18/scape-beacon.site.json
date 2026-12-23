@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "drum",
+      "x": 0,
+      "y": 0,
+      "r": 1.95
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "fx": [
+    {
+      "type": "fire",
+      "x": 0,
+      "y": 0,
+      "z": 6.0884,
+      "r": 0.95
+    },
+    {
+      "type": "fire",
+      "x": 0.1,
+      "y": 0.1,
+      "z": 6.6984,
+      "r": 0.6
+    },
+    {
+      "type": "smoke",
+      "x": 0,
+      "y": 0,
+      "z": 7.5856,
+      "r": 0.5
+    }
+  ],
+  "name": "Agrenor town landscape · scape-beacon"
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "scale",
+      "x": 0,
+      "y": 0,
+      "r": 1.5
+    },
+    {
+      "role": "pan",
+      "x": -2.6,
+      "y": 0.0,
+      "r": 0.95
+    },
+    {
+      "role": "pan",
+      "x": 2.6,
+      "y": 0.0,
+      "r": 0.95
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Agrenor town landscape · scape-ore-scale"
+}
