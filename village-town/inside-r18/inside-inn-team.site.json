@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "board",
+   "x": 0,
+   "y": 0,
+   "w": 1.8,
+   "d": 0.85
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": 0.56,
+   "y": -0.05,
+   "z": 1.3862,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · inn-team"
+}

@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "stage",
+   "x": 0,
+   "y": 0,
+   "w": 2.9,
+   "d": 2.5
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": 0,
+   "y": -1.05,
+   "z": 0.6543,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · inn-stage"
+}
