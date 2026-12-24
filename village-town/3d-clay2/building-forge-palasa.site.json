@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -3.6,
+      "y": 1.3,
+      "w": 5.5,
+      "d": 4.9
+    },
+    {
+      "role": "post",
+      "x": 3.9,
+      "y": -2.2,
+      "r": 0.22
+    },
+    {
+      "role": "post",
+      "x": 6.3,
+      "y": -2.2,
+      "r": 0.22
+    },
+    {
+      "role": "wall",
+      "x": 3.75,
+      "y": 2.3,
+      "w": 5.4,
+      "d": 0.4
+    },
+    {
+      "role": "hearth",
+      "x": 5.0,
+      "y": 1.4,
+      "w": 2.1,
+      "d": 1.4
+    },
+    {
+      "role": "anvil",
+      "x": 3.7,
+      "y": -0.5,
+      "r": 0.42
+    },
+    {
+      "role": "tub",
+      "x": 5.8,
+      "y": -0.6,
+      "r": 0.42
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": -2.4,
+      "y": -4.1,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -2.6,
+      "y": 1.3,
+      "z": 7.7281,
+      "r": 0.3
+    },
+    {
+      "type": "fire",
+      "x": 5.0,
+      "y": 1.4,
+      "z": 1.2421,
+      "r": 0.42
+    },
+    {
+      "type": "smoke",
+      "x": 5.0,
+      "y": 1.805,
+      "z": 6.8758,
+      "r": 0.35
+    },
+    {
+      "type": "glow",
+      "x": -1.05,
+      "y": -2.94,
+      "z": 2.8834,
+      "r": 0.5
+    }
+  ],
+  "name": "Palasa · the small smith: red clay house and an open hearth under a second straw hat, sickles, ploughshares and boat nails"
+}

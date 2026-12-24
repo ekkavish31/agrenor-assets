@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -2.9,
+      "y": 0.6,
+      "w": 6.3,
+      "d": 4.9
+    },
+    {
+      "role": "post",
+      "x": 4.2,
+      "y": -2.5,
+      "r": 0.2
+    },
+    {
+      "role": "post",
+      "x": 6.4,
+      "y": -2.5,
+      "r": 0.2
+    },
+    {
+      "role": "wall",
+      "x": 4.15,
+      "y": 2.35,
+      "w": 5.0,
+      "d": 0.45
+    },
+    {
+      "role": "hearth",
+      "x": 5.2,
+      "y": 1.55,
+      "w": 2.1,
+      "d": 1.4
+    },
+    {
+      "role": "anvil",
+      "x": 3.7,
+      "y": -0.4,
+      "r": 0.42
+    },
+    {
+      "role": "tub",
+      "x": 6.0,
+      "y": -0.5,
+      "r": 0.42
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": -1.55,
+      "y": -3.62,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.5,
+      "y": 1.7,
+      "z": 12.0105,
+      "r": 0.3
+    },
+    {
+      "type": "fire",
+      "x": 5.2,
+      "y": 1.55,
+      "z": 1.2421,
+      "r": 0.42
+    },
+    {
+      "type": "smoke",
+      "x": 5.2,
+      "y": 1.955,
+      "z": 6.3213,
+      "r": 0.35
+    },
+    {
+      "type": "glow",
+      "x": -0.65,
+      "y": -3.34,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Haven · the shipwright's smith: a lime-washed house with a stepped gable, the hearth under slates beside it, anchors and chain for the yard"
+}
