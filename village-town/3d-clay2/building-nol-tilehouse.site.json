@@ -1,0 +1,65 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "wall",
+   "x": 0.0,
+   "y": 0.8,
+   "w": 5.1,
+   "d": 6.7
+  },
+  {
+   "role": "barrel",
+   "x": -2.35,
+   "y": -4.0,
+   "r": 0.24
+  },
+  {
+   "role": "barrel",
+   "x": -0.8,
+   "y": -4.0,
+   "r": 0.24
+  },
+  {
+   "role": "barrel",
+   "x": 0.8,
+   "y": -4.0,
+   "r": 0.24
+  },
+  {
+   "role": "barrel",
+   "x": 2.35,
+   "y": -4.0,
+   "r": 0.24
+  }
+ ],
+ "floors": [],
+ "doors": [
+  {
+   "role": "main",
+   "x": -1.2,
+   "y": -3.02,
+   "nx": 0,
+   "ny": -1,
+   "r": 0.86
+  }
+ ],
+ "fx": [
+  {
+   "type": "smoke",
+   "x": 1.4,
+   "y": 3.0,
+   "z": 6.1549,
+   "r": 0.3
+  },
+  {
+   "type": "glow",
+   "x": -0.05,
+   "y": -2.74,
+   "z": 2.4952,
+   "r": 0.5
+  }
+ ],
+ "name": "Regional villager house · nol-tilehouse"
+}
