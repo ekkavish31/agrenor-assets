@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "sawbuck",
+   "x": 0.16,
+   "y": 0.0,
+   "w": 2.0,
+   "d": 0.86
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-ken-sawhorse"
+}

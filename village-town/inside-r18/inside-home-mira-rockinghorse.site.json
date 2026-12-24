@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "toy",
+   "x": 0.0,
+   "y": -0.05,
+   "w": 1.02,
+   "d": 0.64
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-mira-rockinghorse"
+}

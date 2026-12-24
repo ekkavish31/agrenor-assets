@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "fish",
+   "x": 0.0,
+   "y": -0.03,
+   "w": 1.64,
+   "d": 0.66
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-joe-fishrack"
+}

@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "harvest",
+   "x": 0.0,
+   "y": -0.1,
+   "w": 1.68,
+   "d": 0.98
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-hilda-harvest"
+}
