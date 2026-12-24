@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.8,
+      "y": -0.5,
+      "w": 4.5,
+      "d": 7.3
+    },
+    {
+      "role": "prop",
+      "x": 1.7,
+      "y": -3.8,
+      "w": 0.3,
+      "d": 0.3
+    },
+    {
+      "role": "prop",
+      "x": 1.7,
+      "y": -0.5,
+      "w": 0.3,
+      "d": 0.3
+    },
+    {
+      "role": "prop",
+      "x": 4.1,
+      "y": -3.8,
+      "w": 0.3,
+      "d": 0.3
+    },
+    {
+      "role": "prop",
+      "x": 4.1,
+      "y": -0.5,
+      "w": 0.3,
+      "d": 0.3
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 1.61,
+      "y": 1.1,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.99194
+    },
+    {
+      "role": "step",
+      "x": 1.99,
+      "y": 1.1,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.70853
+    },
+    {
+      "role": "step",
+      "x": 2.37,
+      "y": 1.1,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.42512
+    },
+    {
+      "role": "step",
+      "x": 2.75,
+      "y": 1.1,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.14171
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 1.92,
+      "y": 1.1,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.9,
+      "y": 0.8,
+      "z": 8.3087,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 1.64,
+      "y": 0.12,
+      "z": 3.4933,
+      "r": 0.5
+    }
+  ],
+  "name": "Urathal · a vintner's home: cellar doors half under the ground in a tall stone foot, a grape arbour carried out from the brim, green shutters"
+}

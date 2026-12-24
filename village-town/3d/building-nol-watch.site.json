@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.1,
+      "y": -1.8,
+      "w": 4.1,
+      "d": 4.1000000000000005
+    },
+    {
+      "role": "wall",
+      "x": -0.05,
+      "y": 2.0,
+      "w": 4.8,
+      "d": 4.1
+    },
+    {
+      "role": "prop",
+      "x": 2.8,
+      "y": 3.0,
+      "w": 0.9,
+      "d": 1.2
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.42,
+      "y": -1.8,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.4,
+      "y": 3.1,
+      "z": 5.7114,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.14,
+      "y": -0.65,
+      "z": 2.6616,
+      "r": 0.5
+    }
+  ],
+  "name": "Noluth · a caravan captain's home: a slim three-storey brick tower over a low wing, dark brick, a lamp and pennants to call the wagons in"
+}

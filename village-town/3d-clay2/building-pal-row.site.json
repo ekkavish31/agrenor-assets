@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.2,
+      "y": -3.25,
+      "w": 5.3,
+      "d": 3.3999999999999995
+    },
+    {
+      "role": "wall",
+      "x": -0.2,
+      "y": -0.05,
+      "w": 5.3,
+      "d": 3.5999999999999996
+    },
+    {
+      "role": "wall",
+      "x": -0.2,
+      "y": 3.15,
+      "w": 5.3,
+      "d": 3.4
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.92,
+      "y": 0.6,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 1.0,
+      "y": -3.25,
+      "z": 10.6464,
+      "r": 0.3
+    },
+    {
+      "type": "smoke",
+      "x": -1.5,
+      "y": -0.05,
+      "z": 13.1306,
+      "r": 0.3
+    },
+    {
+      "type": "smoke",
+      "x": 1.0,
+      "y": 3.15,
+      "z": 9.981,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.64,
+      "y": -2.9,
+      "z": 2.6061,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 2.64,
+      "y": -0.35,
+      "z": 2.6061,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 2.64,
+      "y": 2.8,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Palfren · three narrow homes in one row, each family its own wash, height and door, three stepped gables to the street"
+}

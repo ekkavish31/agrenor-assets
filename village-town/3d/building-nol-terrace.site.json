@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.4,
+      "y": 0.7,
+      "w": 5.1,
+      "d": 6.7
+    },
+    {
+      "role": "wall",
+      "x": -0.555,
+      "y": -3.075,
+      "w": 4.29,
+      "d": 1.15
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.62,
+      "y": 0.9,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -2.1,
+      "y": -1.6,
+      "z": 6.2104,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.34,
+      "y": 1.95,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Noluth · a merchant family's home: a square house, a brick stair outside up to the roof, where the family lives under a striped cloth"
+}

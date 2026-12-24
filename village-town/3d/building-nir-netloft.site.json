@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.05,
+      "y": 0.0,
+      "w": 4.2,
+      "d": 9.3
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 2.25,
+      "y": 0.0,
+      "w": 0.38,
+      "d": 1.55,
+      "z": 0.49905
+    },
+    {
+      "role": "step",
+      "x": 2.61,
+      "y": 0.0,
+      "w": 0.38,
+      "d": 1.55,
+      "z": 0.29943
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.52,
+      "y": 0.0,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -0.95,
+      "y": 2.9,
+      "z": 7.0227,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.2,
+      "y": 0.85,
+      "z": 2.9388,
+      "r": 0.5
+    }
+  ],
+  "name": "Nirtal · a netmaker's long house: bare silvered boards, a net loft with a hoist over the door, nets drying on the front"
+}

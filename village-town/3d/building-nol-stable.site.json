@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.5,
+      "y": -1.7,
+      "w": 4.5,
+      "d": 6.3
+    },
+    {
+      "role": "wall",
+      "x": -2.4,
+      "y": 3.0,
+      "w": 0.7,
+      "d": 3.7
+    },
+    {
+      "role": "wall",
+      "x": -0.5,
+      "y": 4.55,
+      "w": 4.5,
+      "d": 0.5999999999999999
+    },
+    {
+      "role": "prop",
+      "x": 2.6,
+      "y": 3.0,
+      "w": 0.8,
+      "d": 0.75
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.22,
+      "y": -1.7,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.9,
+      "y": -3.9,
+      "z": 5.8223,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 1.94,
+      "y": -2.7,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Noluth · a drover's home: one long low house of dusty brick, an open stable bay beside the door, hay kept on the roof, trough and spare wheels"
+}
