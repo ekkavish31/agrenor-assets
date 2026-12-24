@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "wardrobe",
+   "x": 0,
+   "y": 0,
+   "w": 1.3599999999999999,
+   "d": 0.7
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-shep-wardrobe"
+}

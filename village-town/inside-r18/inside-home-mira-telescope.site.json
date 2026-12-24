@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "telescope",
+   "x": 0,
+   "y": 0,
+   "w": 0.72,
+   "d": 0.8
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-mira-telescope"
+}
