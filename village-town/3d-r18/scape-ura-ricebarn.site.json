@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"wall","x":0,"y":0,"w":7.0,"d":8.6},{"role":"goods","x":2.55,"y":-5.1,"w":1.2,"d":1.0},{"role":"jar","x":-2.4,"y":-5.0,"r":0.4}],"floors":[],"doors":[],"name":"Palasa · rice barn on stone staddles: no mouse and no flood reaches the floor; the ladder is taken away at night"}
