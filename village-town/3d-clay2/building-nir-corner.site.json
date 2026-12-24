@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -1.6,
+      "y": 0.0,
+      "w": 4.3,
+      "d": 8.1
+    },
+    {
+      "role": "wall",
+      "x": 2.15,
+      "y": -2.1,
+      "w": 3.8,
+      "d": 3.9
+    }
+  ],
+  "floors": [
+    {
+      "role": "porch",
+      "x": 1.55,
+      "y": 1.8,
+      "w": 2.2,
+      "d": 4.1,
+      "z": 0.7763
+    },
+    {
+      "role": "step",
+      "x": 2.85,
+      "y": 2.05,
+      "w": 0.36,
+      "d": 1.3,
+      "z": 0.5545
+    },
+    {
+      "role": "step",
+      "x": 3.19,
+      "y": 2.05,
+      "w": 0.36,
+      "d": 1.3,
+      "z": 0.3327
+    },
+    {
+      "role": "step",
+      "x": 3.53,
+      "y": 2.05,
+      "w": 0.36,
+      "d": 1.3,
+      "z": 0.1109
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 3.3,
+      "y": 1.5,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -2.6,
+      "y": 2.0,
+      "z": 7.3485,
+      "r": 0.3
+    }
+  ],
+  "name": "Nirtal · a house round its own corner: two hulls at right angles, a planked porch in the angle, rust-red boards"
+}
