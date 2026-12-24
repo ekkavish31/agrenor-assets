@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "workbench",
+   "x": 0.0,
+   "y": -0.03,
+   "w": 2.06,
+   "d": 0.86
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-tom-workbench"
+}

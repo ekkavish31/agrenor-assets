@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "barrel",
+   "x": 0.05,
+   "y": 0.05,
+   "w": 1.2,
+   "d": 0.62
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-berg-quiverbarrel"
+}

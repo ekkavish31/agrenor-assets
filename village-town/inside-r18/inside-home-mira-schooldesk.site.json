@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "desk",
+   "x": 0,
+   "y": 0,
+   "w": 1.5,
+   "d": 0.74
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": 0.56,
+   "y": 0.05,
+   "z": 1.3308,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · home-mira-schooldesk"
+}

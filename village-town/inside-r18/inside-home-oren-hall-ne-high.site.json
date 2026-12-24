@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -2.361,
+   "y": -0.42,
+   "z": 2.3178,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · home-oren-hall-ne-high"
+}

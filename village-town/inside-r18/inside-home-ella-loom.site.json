@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "loom",
+   "x": -0.06,
+   "y": -0.18,
+   "w": 1.8,
+   "d": 1.42
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-ella-loom"
+}
