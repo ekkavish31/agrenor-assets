@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"post","x":-1.1,"y":0.0,"w":0.4,"d":0.4},{"role":"post","x":1.1,"y":0.0,"w":0.4,"d":0.4}],"floors":[],"doors":[],"fx":[{"type":"glow","x":1.4,"y":-0.32,"z":2.4398,"r":0.5}],"name":"Trade · orders-board"}

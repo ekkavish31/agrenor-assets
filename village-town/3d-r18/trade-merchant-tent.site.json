@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"tent","x":0,"y":0,"w":2.6,"d":2.6}],"floors":[],"doors":[],"fx":[{"type":"glow","x":-1.4,"y":-1.47,"z":1.9962,"r":0.5}],"name":"Trade · merchant-tent"}

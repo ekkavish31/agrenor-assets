@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"post","x":-0.9,"y":0.0,"w":0.25,"d":0.25},{"role":"post","x":0.9,"y":0.0,"w":0.25,"d":0.25}],"floors":[],"doors":[],"name":"Item shop prop · willowshore · net-post"}
