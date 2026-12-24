@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -3.2,
+      "y": 0.9,
+      "w": 5.7,
+      "d": 4.9
+    },
+    {
+      "role": "post",
+      "x": 4.1,
+      "y": -2.2,
+      "r": 0.2
+    },
+    {
+      "role": "post",
+      "x": 4.1,
+      "y": 2.2,
+      "r": 0.2
+    },
+    {
+      "role": "post",
+      "x": 6.4,
+      "y": -2.2,
+      "r": 0.2
+    },
+    {
+      "role": "post",
+      "x": 6.4,
+      "y": 2.2,
+      "r": 0.2
+    },
+    {
+      "role": "wall",
+      "x": 4.0,
+      "y": 2.3,
+      "w": 5.2,
+      "d": 0.35
+    },
+    {
+      "role": "hearth",
+      "x": 5.2,
+      "y": 1.4,
+      "w": 2.1,
+      "d": 1.4
+    },
+    {
+      "role": "anvil",
+      "x": 3.8,
+      "y": -0.5,
+      "r": 0.42
+    },
+    {
+      "role": "tub",
+      "x": 6.0,
+      "y": -0.6,
+      "r": 0.42
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": -1.9,
+      "y": -4.2,
+      "nx": 0,
+      "ny": -1,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -2.0,
+      "y": 1.3,
+      "z": 7.449,
+      "r": 0.3
+    },
+    {
+      "type": "fire",
+      "x": 5.2,
+      "y": 1.4,
+      "z": 1.2421,
+      "r": 0.42
+    },
+    {
+      "type": "smoke",
+      "x": 5.2,
+      "y": 1.805,
+      "z": 6.217,
+      "r": 0.35
+    }
+  ],
+  "name": "Nirasa · the boat smith: painted boards under an upturned hull, the hearth on a stone floor beside it, buoys and chain on the wall"
+}
