@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.55,
+      "y": 0.0,
+      "w": 4.0,
+      "d": 4.7
+    }
+  ],
+  "floors": [
+    {
+      "role": "porch",
+      "x": 1.95,
+      "y": 0.0,
+      "w": 1.3,
+      "d": 4.6,
+      "z": 0.60995
+    },
+    {
+      "role": "step",
+      "x": 2.77,
+      "y": -0.6,
+      "w": 0.36,
+      "d": 1.4,
+      "z": 0.38815
+    },
+    {
+      "role": "step",
+      "x": 3.11,
+      "y": -0.6,
+      "w": 0.36,
+      "d": 1.4,
+      "z": 0.18853
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 3.25,
+      "y": -0.6,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.2,
+      "y": -1.0,
+      "z": 7.196,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 1.6,
+      "y": 0.25,
+      "z": 2.8279,
+      "r": 0.5
+    }
+  ],
+  "name": "Nirtal · a ferryman's cottage: small and square, ochre boards, the roof reaching out over a porch on two posts"
+}

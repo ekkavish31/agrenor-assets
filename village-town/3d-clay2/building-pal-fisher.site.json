@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.35,
+      "y": -0.3,
+      "w": 4.8,
+      "d": 7.1000000000000005
+    },
+    {
+      "role": "prop",
+      "x": 3.0,
+      "y": -2.2,
+      "w": 1.1,
+      "d": 2.6
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.52,
+      "y": 0.2,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.35,
+      "y": 1.3,
+      "z": 8.9884,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.24,
+      "y": -0.75,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Palfren · a fisher's cottage: one storey and an attic, sea-blue wash, broad side to the street, boat on its trestles, fish drying under the eave"
+}

@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.4,
+      "y": -1.95,
+      "w": 5.3,
+      "d": 4.2
+    },
+    {
+      "role": "wall",
+      "x": 0.2,
+      "y": 1.95,
+      "w": 5.3,
+      "d": 4.2
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 3.05,
+      "y": 1.2,
+      "w": 0.38,
+      "d": 1.55,
+      "z": 0.7763
+    },
+    {
+      "role": "step",
+      "x": 3.41,
+      "y": 1.2,
+      "w": 0.38,
+      "d": 1.55,
+      "z": 0.5545
+    },
+    {
+      "role": "step",
+      "x": 3.77,
+      "y": 1.2,
+      "w": 0.38,
+      "d": 1.55,
+      "z": 0.3327
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 3.32,
+      "y": 1.2,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 1.5,
+      "y": 2.95,
+      "z": 7.9086,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 3.0,
+      "y": 1.9,
+      "z": 3.0497,
+      "r": 0.5
+    }
+  ],
+  "name": "Nirtal · twin hulls: two gables side by side to the street, one family under both, a slate porch joining them"
+}
