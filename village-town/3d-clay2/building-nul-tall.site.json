@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "wall",
+   "x": 0,
+   "y": 0,
+   "w": 5.3,
+   "d": 6.1
+  }
+ ],
+ "floors": [],
+ "doors": [
+  {
+   "role": "main",
+   "x": 0.0,
+   "y": -3.52,
+   "nx": 0,
+   "ny": -1,
+   "r": 0.86
+  }
+ ],
+ "fx": [
+  {
+   "type": "smoke",
+   "x": 1.05,
+   "y": 1.6,
+   "z": 14.4041,
+   "r": 0.3
+  },
+  {
+   "type": "glow",
+   "x": 0.835,
+   "y": -3.9,
+   "z": 2.1625,
+   "r": 0.5
+  }
+ ],
+ "name": "Kit · north-tall"
+}
