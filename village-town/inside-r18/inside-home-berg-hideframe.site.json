@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "hide",
+   "x": 0.0,
+   "y": 0.12,
+   "w": 1.5,
+   "d": 0.92
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · home-berg-hideframe"
+}
