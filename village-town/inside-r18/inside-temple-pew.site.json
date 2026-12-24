@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "pew",
+   "x": 0.0,
+   "y": 0.04,
+   "w": 3.21,
+   "d": 0.8
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · temple-pew"
+}

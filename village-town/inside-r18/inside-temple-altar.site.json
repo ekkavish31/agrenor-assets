@@ -1,0 +1,32 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "altar",
+   "x": 0.0,
+   "y": -0.02,
+   "w": 4.1,
+   "d": 1.75
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": -0.92,
+   "y": 0.1,
+   "z": 1.9529,
+   "r": 0.5
+  },
+  {
+   "type": "glow",
+   "x": 0.92,
+   "y": 0.1,
+   "z": 1.9529,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · temple-altar"
+}
