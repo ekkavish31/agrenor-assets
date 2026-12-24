@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "sack",
+   "x": 0.03,
+   "y": -0.1,
+   "w": 1.42,
+   "d": 1.1
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · shop-sacks"
+}

@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "barrel",
+   "x": 0.0,
+   "y": -0.08,
+   "w": 1.4,
+   "d": 1.2
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "fx": [
+  {
+   "type": "glow",
+   "x": 0.36,
+   "y": 0.16,
+   "z": 0.7929,
+   "r": 0.5
+  }
+ ],
+ "name": "inside · shop-casks"
+}
