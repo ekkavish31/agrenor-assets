@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"gate","x":0,"y":0,"w":1.9000000000000001,"d":0.34}],"floors":[],"doors":[],"name":"Decor · canal-sluice-gate"}

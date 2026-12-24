@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"oven","x":0,"y":0,"w":1.9,"d":1.7}],"floors":[],"doors":[],"name":"Kit prop · bread-oven","fx":[{"type":"fire","x":0.0,"y":-0.8,"z":1.109,"r":0.3},{"type":"smoke","x":0.3,"y":0.42,"z":3.2715,"r":0.22}]}
