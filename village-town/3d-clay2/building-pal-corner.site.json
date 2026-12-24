@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "wall",
+   "x": 1.4,
+   "y": -1.4,
+   "w": 3.5,
+   "d": 3.5
+  },
+  {
+   "role": "wall",
+   "x": 0.0,
+   "y": 1.6,
+   "w": 6.3,
+   "d": 3.0999999999999996
+  },
+  {
+   "role": "wall",
+   "x": -1.6,
+   "y": -1.4,
+   "w": 3.0999999999999996,
+   "d": 3.5
+  }
+ ],
+ "floors": [],
+ "doors": [
+  {
+   "role": "main",
+   "x": 3.62,
+   "y": -2.2,
+   "nx": 1,
+   "ny": 0,
+   "r": 0.86
+  }
+ ],
+ "fx": [
+  {
+   "type": "smoke",
+   "x": -1.9,
+   "y": 1.05,
+   "z": 10.2583,
+   "r": 0.3
+  },
+  {
+   "type": "glow",
+   "x": 3.34,
+   "y": -1.4,
+   "z": 2.6061,
+   "r": 0.5
+  }
+ ],
+ "name": "Regional villager house · pal-corner"
+}
