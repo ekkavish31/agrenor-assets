@@ -1,6 +1,6 @@
 # Battle HUD art · v98.1080
 
-view.webp (camera angle) was drawn as vector on the same tile and added in v98.1653.
+view.webp (camera angle) was drawn as vector on the same tile and added in v98.1654.
 
 Eight painted square control faces and two transparent card piles. Prompts: ivory parchment, aged gold, readable small painted objects; end/undo/auto/absorb/redraw/menu/grid/stop; navy compass-backed draw pile and loose ivory discard cards. No baked letters or counters. Built-in image generator, referenced the existing v2-deck menu material style. Cropped into independent WebP files.
 
