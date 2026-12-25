@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"trunk","x":0,"y":0,"r":0.49}],"floors":[],"doors":[],"canopy":{"r":2.5,"z0":0.6,"z1":13.0},"name":"Tree · spruce","source":"procedural (no 2D picture)"}
