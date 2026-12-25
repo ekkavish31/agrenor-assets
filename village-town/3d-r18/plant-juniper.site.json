@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"bush","x":0,"y":0,"r":0.6}],"floors":[],"doors":[],"canopy":{"r":0.8,"z0":0,"z1":2.2},"name":"Plant · juniper","source":"procedural (no 2D picture)"}
