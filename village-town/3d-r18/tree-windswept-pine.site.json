@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"trunk","x":0,"y":0,"r":0.53}],"floors":[],"doors":[],"canopy":{"r":4,"z0":4.2,"z1":7.7},"name":"Tree · windswept-pine","source":"procedural (no 2D picture)"}
