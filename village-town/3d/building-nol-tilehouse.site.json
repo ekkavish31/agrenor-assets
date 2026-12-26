@@ -48,11 +48,18 @@
   "fx": [
     {
       "type": "smoke",
-      "x": 1.2,
-      "y": 2.6,
-      "z": 7.0976,
+      "x": 1.4,
+      "y": 3.0,
+      "z": 6.1549,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": -0.05,
+      "y": -2.74,
+      "z": 2.4952,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 nol-tilehouse"
+  "name": "Regional villager house · nol-tilehouse"
 }

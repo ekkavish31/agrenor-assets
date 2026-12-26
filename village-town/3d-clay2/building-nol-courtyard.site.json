@@ -1,68 +1,68 @@
 {
- "version": 1,
- "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
- "blocks": [
-  {
-   "role": "wall",
-   "x": -1.1,
-   "y": 0.0,
-   "w": 3.6999999999999997,
-   "d": 7.1
-  },
-  {
-   "role": "wall",
-   "x": 5.7,
-   "y": 3.4,
-   "w": 2.2,
-   "d": 0.4
-  },
-  {
-   "role": "wall",
-   "x": 1.1,
-   "y": 3.4,
-   "w": 2.2,
-   "d": 0.4
-  },
-  {
-   "role": "wall",
-   "x": 6.8,
-   "y": 2.0,
-   "w": 0.4,
-   "d": 2.8
-  },
-  {
-   "role": "wall",
-   "x": 0.0,
-   "y": 2.0,
-   "w": 0.4,
-   "d": 2.8
-  },
-  {
-   "role": "barrel",
-   "x": 1.6,
-   "y": 2.4,
-   "r": 0.42
-  }
- ],
- "floors": [],
- "doors": [
-  {
-   "role": "main",
-   "x": 1.22,
-   "y": 0.0,
-   "nx": 1,
-   "ny": 0,
-   "r": 0.86
-  }
- ],
- "name": "Regional villager house · nol-courtyard",
- "fx": [
-  {
-   "type": "smoke",
-   "x": -2.0,
-   "y": -2.6,
-   "z": 6.1549,
-   "r": 0.3
-  }
- ]
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -1.1,
+      "y": 0.0,
+      "w": 3.6999999999999997,
+      "d": 7.1
+    },
+    {
+      "role": "wall",
+      "x": 5.7,
+      "y": 3.4,
+      "w": 2.2,
+      "d": 0.4
+    },
+    {
+      "role": "wall",
+      "x": 1.1,
+      "y": 3.4,
+      "w": 2.2,
+      "d": 0.4
+    },
+    {
+      "role": "wall",
+      "x": 6.8,
+      "y": 2.0,
+      "w": 0.4,
+      "d": 2.8
+    },
+    {
+      "role": "wall",
+      "x": 0.0,
+      "y": 2.0,
+      "w": 0.4,
+      "d": 2.8
+    },
+    {
+      "role": "barrel",
+      "x": 1.6,
+      "y": 2.4,
+      "r": 0.42
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 1.22,
+      "y": 0.0,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "name": "Regional villager house · nol-courtyard",
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -2.0,
+      "y": -2.6,
+      "z": 5.7668,
+      "r": 0.3
+    }
+  ]
 }

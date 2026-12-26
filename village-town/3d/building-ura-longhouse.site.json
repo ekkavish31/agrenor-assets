@@ -57,11 +57,18 @@
   "fx": [
     {
       "type": "smoke",
-      "x": -0.8,
-      "y": -2.6,
-      "z": 7.6521,
+      "x": -1.2,
+      "y": -2.4,
+      "z": 8.0039,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.64,
+      "y": 0.92,
+      "z": 2.9388,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 ura-longhouse"
+  "name": "Regional villager house · ura-longhouse"
 }
