@@ -24,11 +24,18 @@
   "fx": [
     {
       "type": "smoke",
-      "x": 3.0,
-      "y": 1.6,
-      "z": 10.3581,
+      "x": 2.45,
+      "y": 1.1,
+      "z": 11.0623,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.76,
+      "y": -2.94,
+      "z": 2.6061,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 pal-warehouse-home"
+  "name": "Regional villager house · pal-warehouse-home"
 }
