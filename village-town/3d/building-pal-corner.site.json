@@ -38,11 +38,18 @@
   "fx": [
     {
       "type": "smoke",
-      "x": -2.2,
-      "y": 2.2,
-      "z": 10.3137,
+      "x": -1.9,
+      "y": 1.05,
+      "z": 10.2583,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 3.34,
+      "y": -1.28,
+      "z": 2.6061,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 pal-corner"
+  "name": "Regional villager house · pal-corner"
 }
