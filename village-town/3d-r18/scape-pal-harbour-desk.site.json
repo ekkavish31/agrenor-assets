@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"booth","x":0.0,"y":0.1,"w":2.3,"d":1.9}],"floors":[],"doors":[],"fx":[{"type":"glow","x":1.05,"y":-1.0,"z":2.3289,"r":0.5}],"name":"Haven · the harbourmaster's booth: slate roof, open counter with the ledger, a board of tide marks, lantern"}
