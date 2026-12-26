@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.3,
+      "y": 0.0,
+      "w": 4.8999999999999995,
+      "d": 7.5
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 3.68,
+      "y": 0.0,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.3,
+      "y": 1.9,
+      "z": 11.1923,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 3.2,
+      "y": 0.91,
+      "z": 2.1625,
+      "r": 0.5
+    }
+  ],
+  "name": "Nuleth · a bell founder's home: dressed granite to the eaves, round lights, a cross gable to the street and a bell of his own astride the ridge"
+}

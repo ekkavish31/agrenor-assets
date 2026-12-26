@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.9,
+      "y": 0.0,
+      "w": 4.5,
+      "d": 7.5
+    }
+  ],
+  "floors": [
+    {
+      "role": "floor",
+      "x": 1.925,
+      "y": 0.0,
+      "w": 1.45,
+      "d": 7.0,
+      "z": 0.7763
+    },
+    {
+      "role": "step",
+      "x": 2.84,
+      "y": 0.0,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.5545
+    },
+    {
+      "role": "step",
+      "x": 3.22,
+      "y": 0.0,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.3327
+    },
+    {
+      "role": "step",
+      "x": 3.6,
+      "y": 0.0,
+      "w": 0.4,
+      "d": 1.6,
+      "z": 0.1109
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 1.82,
+      "y": 0.0,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.8,
+      "y": 0.7,
+      "z": 10.6947,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 1.54,
+      "y": -0.95,
+      "z": 2.9943,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 1.54,
+      "y": 0.95,
+      "z": 2.9943,
+      "r": 0.5
+    }
+  ],
+  "name": "Urathal · the elder's house: a small upper room with a hat of its own rises through the great brim below, a veranda along the street"
+}
