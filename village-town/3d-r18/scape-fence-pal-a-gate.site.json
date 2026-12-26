@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "pillar",
+      "x": -1.2,
+      "y": 0.0,
+      "w": 0.7,
+      "d": 0.7
+    },
+    {
+      "role": "pillar",
+      "x": 1.2,
+      "y": 0.0,
+      "w": 0.7,
+      "d": 0.7
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Agrenor R20 fence · scape-fence-pal-a-gate"
+}
