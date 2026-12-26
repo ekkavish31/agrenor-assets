@@ -1,0 +1,16 @@
+{
+ "version": 1,
+ "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+ "blocks": [
+  {
+   "role": "cabinet",
+   "x": 0,
+   "y": 0,
+   "w": 1.92,
+   "d": 0.58
+  }
+ ],
+ "floors": [],
+ "doors": [],
+ "name": "inside · healer-drawers"
+}
