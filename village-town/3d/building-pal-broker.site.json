@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.3,
+      "y": 0.0,
+      "w": 5.1000000000000005,
+      "d": 9.3
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.72,
+      "y": 2.35,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 1.0,
+      "y": -1.35,
+      "z": 14.0621,
+      "r": 0.3
+    },
+    {
+      "type": "smoke",
+      "x": 1.0,
+      "y": 1.35,
+      "z": 14.0621,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.44,
+      "y": 1.42,
+      "z": 2.6061,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 2.44,
+      "y": -1.55,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Palfren · broker's counting house: one broad front of three storeys with two stepped gables, a cart passage in the middle, bays for watching the quay, brass scales over the arch"
+}

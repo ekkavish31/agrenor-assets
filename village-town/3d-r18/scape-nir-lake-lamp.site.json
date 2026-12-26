@@ -1,0 +1,1 @@
+{"version":1,"axes":"GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).","blocks":[{"role":"lamp","x":0,"y":0,"r":0.28}],"floors":[],"doors":[],"fx":[{"type":"glow","x":0,"y":0,"z":3.2161,"r":0.6},{"type":"glow","x":0,"y":0,"z":3.2161,"r":0.5}],"name":"Nirasa · quay lamp: a white post on a sandstone foot, a brass and glass lantern under a green copper cap"}

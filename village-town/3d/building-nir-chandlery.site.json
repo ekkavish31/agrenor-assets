@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.5,
+      "y": 0.0,
+      "w": 4.7,
+      "d": 8.3
+    }
+  ],
+  "floors": [
+    {
+      "role": "step",
+      "x": 2.05,
+      "y": 1.35,
+      "w": 0.38,
+      "d": 1.55,
+      "z": 0.49905
+    },
+    {
+      "role": "step",
+      "x": 2.41,
+      "y": 1.35,
+      "w": 0.38,
+      "d": 1.55,
+      "z": 0.29943
+    }
+  ],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.32,
+      "y": 1.35,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.5,
+      "y": -2.2,
+      "z": 7.4712,
+      "r": 0.3
+    }
+  ],
+  "name": "Nirtal · a lake grocer's: a low shop with a counter hatch under a broad shingled hood, a row of coloured lamps, jars and floats, the living room under the hull behind"
+}

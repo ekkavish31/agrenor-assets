@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": -0.35,
+      "y": -1.7,
+      "w": 4.8,
+      "d": 5.7
+    },
+    {
+      "role": "wall",
+      "x": -0.35,
+      "y": 2.65,
+      "w": 4.0,
+      "d": 3.5999999999999996
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 2.52,
+      "y": -0.45,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -1.25,
+      "y": -2.9,
+      "z": 8.9884,
+      "r": 0.3
+    },
+    {
+      "type": "smoke",
+      "x": -0.35,
+      "y": 2.65,
+      "z": 10.0503,
+      "r": 0.5
+    },
+    {
+      "type": "glow",
+      "x": 2.24,
+      "y": -1.28,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Palfren · smokehouse: a low sea-washed home and a tarred smoke tower with slatted vents, herring on racks under the eave, split wood by the door"
+}
