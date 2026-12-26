@@ -51,9 +51,16 @@
       "type": "smoke",
       "x": -1.0,
       "y": 1.6,
-      "z": 7.4591,
+      "z": 7.6313,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.6,
+      "y": 0.62,
+      "z": 3.0165,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 nir-clapboard"
+  "name": "Regional villager house · nir-clapboard"
 }

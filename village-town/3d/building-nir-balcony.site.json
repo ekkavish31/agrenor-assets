@@ -51,9 +51,16 @@
       "type": "smoke",
       "x": -1.6,
       "y": -1.6,
-      "z": 9.9422,
+      "z": 9.9442,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.3,
+      "y": -0.18,
+      "z": 2.9943,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 nir-balcony"
+  "name": "Regional villager house · nir-balcony"
 }

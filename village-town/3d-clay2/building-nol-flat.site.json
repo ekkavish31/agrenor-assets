@@ -1,48 +1,48 @@
 {
- "version": 1,
- "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
- "blocks": [
-  {
-   "role": "wall",
-   "x": 0.0,
-   "y": 0.0,
-   "w": 5.5,
-   "d": 5.8999999999999995
-  },
-  {
-   "role": "wall",
-   "x": -1.0,
-   "y": 1.1,
-   "w": 3.5,
-   "d": 3.6999999999999997
-  }
- ],
- "floors": [],
- "doors": [
-  {
-   "role": "main",
-   "x": 3.22,
-   "y": 0.6,
-   "nx": 1,
-   "ny": 0,
-   "r": 0.86
-  }
- ],
- "fx": [
-  {
-   "type": "smoke",
-   "x": 0.5,
-   "y": -1.9,
-   "z": 9.3156,
-   "r": 0.3
-  },
-  {
-   "type": "glow",
-   "x": 1.9,
-   "y": -0.34,
-   "z": 2.6061,
-   "r": 0.5
-  }
- ],
- "name": "Regional villager house · nol-flat"
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "wall",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 5.5,
+      "d": 5.8999999999999995
+    },
+    {
+      "role": "wall",
+      "x": -1.0,
+      "y": 1.1,
+      "w": 3.5,
+      "d": 3.6999999999999997
+    }
+  ],
+  "floors": [],
+  "doors": [
+    {
+      "role": "main",
+      "x": 3.22,
+      "y": 0.6,
+      "nx": 1,
+      "ny": 0,
+      "r": 0.86
+    }
+  ],
+  "fx": [
+    {
+      "type": "smoke",
+      "x": 0.5,
+      "y": -1.9,
+      "z": 9.3156,
+      "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 1.9,
+      "y": -0.34,
+      "z": 2.6061,
+      "r": 0.5
+    }
+  ],
+  "name": "Regional villager house · nol-flat"
 }
