@@ -55,5 +55,14 @@
       "r": 0.86
     }
   ],
-  "name": "Regional villager house \u00b7 nol-courtyard"
+  "name": "Regional villager house · nol-courtyard",
+  "fx": [
+    {
+      "type": "smoke",
+      "x": -2.0,
+      "y": -2.6,
+      "z": 5.7668,
+      "r": 0.3
+    }
+  ]
 }

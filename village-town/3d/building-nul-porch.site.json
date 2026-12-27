@@ -31,11 +31,18 @@
   "fx": [
     {
       "type": "smoke",
-      "x": 1.4,
+      "x": 1.155,
       "y": 0.8,
-      "z": 8.7833,
-      "r": 0.3
+      "z": 9.3968,
+      "r": 0.25
+    },
+    {
+      "type": "glow",
+      "x": 0.91,
+      "y": -4.3,
+      "z": 2.2734,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 nul-porch"
+  "name": "Regional villager house · nul-porch"
 }

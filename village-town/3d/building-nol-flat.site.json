@@ -31,11 +31,18 @@
   "fx": [
     {
       "type": "smoke",
-      "x": -1.9,
-      "y": 2.2,
-      "z": 9.2047,
+      "x": 0.5,
+      "y": -1.9,
+      "z": 9.3156,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 1.9,
+      "y": -0.34,
+      "z": 2.6061,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 nol-flat"
+  "name": "Regional villager house · nol-flat"
 }

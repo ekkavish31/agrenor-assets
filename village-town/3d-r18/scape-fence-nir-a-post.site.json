@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "axes": "GLB XZ ground, Y up. Gameplay local (u,v,h) maps to GLB (u,h,-v).",
+  "blocks": [
+    {
+      "role": "post",
+      "x": 0,
+      "y": 0,
+      "w": 0.4,
+      "d": 0.4
+    }
+  ],
+  "floors": [],
+  "doors": [],
+  "name": "Agrenor R20 fence · scape-fence-nir-a-post"
+}
