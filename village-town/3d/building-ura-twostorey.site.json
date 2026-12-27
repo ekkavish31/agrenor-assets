@@ -51,9 +51,16 @@
       "type": "smoke",
       "x": -1.5,
       "y": 1.5,
-      "z": 10.6464,
+      "z": 10.9764,
       "r": 0.3
+    },
+    {
+      "type": "glow",
+      "x": 2.84,
+      "y": -0.05,
+      "z": 2.9943,
+      "r": 0.5
     }
   ],
-  "name": "Regional villager house \u00b7 ura-twostorey"
+  "name": "Regional villager house · ura-twostorey"
 }
