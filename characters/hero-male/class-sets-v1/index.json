@@ -1,0 +1,156 @@
+{
+  "hero": "male",
+  "pose": "idle",
+  "cell": [
+    384,
+    448
+  ],
+  "rows": [
+    "SW",
+    "NE"
+  ],
+  "columns": {
+    "Rogue.png": [
+      "face",
+      "waist",
+      "head",
+      "hands",
+      "neck",
+      "feet"
+    ],
+    "Guardian.png": [
+      "head",
+      "shoulders",
+      "chest",
+      "hands",
+      "legs",
+      "feet"
+    ],
+    "Warrior.png": [
+      "head",
+      "shoulders",
+      "chest",
+      "hands",
+      "legs",
+      "feet"
+    ],
+    "Mage.png": [
+      "head",
+      "waist",
+      "shoulders",
+      "hands",
+      "neck",
+      "feet"
+    ],
+    "Cleric.png": [
+      "head",
+      "neck",
+      "chest",
+      "hands",
+      "shoulders",
+      "feet"
+    ],
+    "Ranger.png": [
+      "head",
+      "back",
+      "hands",
+      "waist",
+      "shoulders",
+      "feet"
+    ],
+    "base.png": [
+      "base",
+      "base-no-boots"
+    ]
+  },
+  "tiers": {
+    "Basic": {
+      "pieces": 2,
+      "maxClasses": 1
+    },
+    "Advance": {
+      "pieces": 4,
+      "maxClasses": 2
+    },
+    "Expert": {
+      "pieces": 6,
+      "maxClasses": 3
+    }
+  },
+  "uniqueSlots": true,
+  "slots": {
+    "head": "ศีรษะ",
+    "face": "ใบหน้า",
+    "neck": "คอ",
+    "shoulders": "ไหล่",
+    "chest": "ลำตัว",
+    "hands": "มือ",
+    "waist": "เอว",
+    "legs": "ต้นขาและเข่า",
+    "feet": "เท้า",
+    "back": "หลัง"
+  },
+  "catalog": {
+    "Rogue": {
+      "face": "ผ้าปิดปาก",
+      "waist": "เข็มขัดมีด",
+      "head": "หมวกขนนก",
+      "hands": "ถุงมือหนัง",
+      "neck": "เหรียญจิ้งจอก",
+      "feet": "รองเท้าหนัง"
+    },
+    "Guardian": {
+      "head": "หมวกปีกทอง",
+      "shoulders": "เกราะไหล่",
+      "chest": "เกราะปราสาท",
+      "hands": "ถุงมือเกราะ",
+      "legs": "เกราะขา",
+      "feet": "รองเท้าเกราะ"
+    },
+    "Warrior": {
+      "head": "ผ้าคาดหัวแดง",
+      "shoulders": "เกราะไหล่สิงห์",
+      "chest": "เสื้อหนังคาดผ้าแดง",
+      "hands": "ผ้าพันแขน",
+      "legs": "สนับเข่าหนัง",
+      "feet": "บูตเชือกแดง"
+    },
+    "Mage": {
+      "head": "หมวกดารา",
+      "waist": "ตำราเวท",
+      "shoulders": "ผ้าคลุมดาว",
+      "hands": "ถุงมืออาคม",
+      "neck": "จี้จันทร์",
+      "feet": "รองเท้าจันทร์"
+    },
+    "Cleric": {
+      "head": "รัดเกล้าปีก",
+      "neck": "เหรียญศักดิ์สิทธิ์",
+      "chest": "เสื้อคลุมสุริยะ",
+      "hands": "ถุงมือขาว",
+      "shoulders": "เกราะปีก",
+      "feet": "รองเท้าสุริยะ"
+    },
+    "Ranger": {
+      "head": "ฮู้ดใบไม้",
+      "back": "กระบอกธนู",
+      "hands": "ปลอกแขน",
+      "waist": "กระเป๋าคาดเอว",
+      "shoulders": "เกราะใบไม้",
+      "feet": "รองเท้านายพราน"
+    }
+  },
+  "drawOrder": [
+    "feet",
+    "legs",
+    "chest",
+    "waist",
+    "neck",
+    "shoulders",
+    "hands",
+    "face",
+    "head",
+    "back"
+  ],
+  "base": "Use base-no-boots instead of base when feet are equipped. Paint SW Ranger-back before the base. Skip neck in NE. Warrior sleeves are included in chest."
+}
