@@ -1,0 +1,681 @@
+{
+  "size": [
+    896,
+    1344
+  ],
+  "jobs": [
+    "Warrior",
+    "Guardian",
+    "Ranger",
+    "Cleric",
+    "Rogue",
+    "Mage"
+  ],
+  "items": [
+    "Head",
+    "Chest",
+    "Shoulders",
+    "Thighs",
+    "Gauntlets",
+    "Boots",
+    "Special-A",
+    "Special-B",
+    "Special-C"
+  ],
+  "stack": [
+    4,
+    2,
+    7,
+    3,
+    8,
+    5,
+    6,
+    9,
+    1
+  ],
+  "hideUnderBoots": "M260 1065L273 1014 280 1009 295 1018Q326 1029 372 1017L402 1001 416 1002 421 1054 423 1086 430 1021 440 1025Q479 1054 544 1016L545 994 574 997 596 1073 626 1325H168V1090Z",
+  "th": [
+    "นักรบ",
+    "การ์เดียน",
+    "นักล่า",
+    "นักบวช",
+    "โจร",
+    "นักเวท"
+  ],
+  "labels": [
+    "หมวก",
+    "เกราะอก",
+    "เกราะไหล่",
+    "เกราะต้นขา",
+    "เกราะมือ",
+    "รองเท้า",
+    "กิมมิก A",
+    "กิมมิก B",
+    "กิมมิก C"
+  ],
+  "extra": [
+    [
+      "ปกขนสัตว์",
+      "เขาสัญญาณ",
+      "เข็มกลัดสิงโต"
+    ],
+    [
+      "โล่สะพายหลัง",
+      "ผ้าตราปราสาท",
+      "เข็มกลัดโล่พิทักษ์"
+    ],
+    [
+      "กระบอกลูกธนู",
+      "กระเป๋าเชือก",
+      "เข็มกลัดใบไม้"
+    ],
+    [
+      "เหรียญศักดิ์สิทธิ์",
+      "คัมภีร์",
+      "เข็มกลัดสุริยัน"
+    ],
+    [
+      "ผ้าปิดปาก",
+      "เข็มขัดมีดคู่",
+      "เข็มกลัดพลอยแดง"
+    ],
+    [
+      "กระบอกม้วนคาถา",
+      "ขวดยาคู่",
+      "เข็มกลัดอเมทิสต์"
+    ]
+  ],
+  "headMasks": [
+    "M160 100H570V420L493 420Q479 419 465 420L468 414L464 415L448 371L396 307L316 305L275 353L269 416L211 434L173 385Z",
+    "M160 100H570V420L493 420Q479 419 465 420L468 414L464 415L451 355L401 303L311 295L272 336L255 408L206 431Z",
+    "M160 100H570V420L493 420Q479 419 465 420L468 414L464 415L465 412L472 385L469 356L422 319L345 305L270 317L255 356L200 384Z",
+    "M160 100H570V420L493 420Q479 419 465 420L468 414L464 415L467 403L466 367L417 315L329 304L279 324L265 383L238 421L203 420Z",
+    "M160 100H570V420L493 420Q479 419 465 420L468 414L464 415L479 391L466 370L408 310L329 305L269 331L258 373L237 405L202 423Z",
+    "M160 100H570V420L493 420Q479 419 465 420L468 414L464 415L468 403L475 365L420 319L318 303L266 335L247 386L203 421Z"
+  ],
+  "anchor": [
+    0,
+    0
+  ],
+  "headMaskOrder": [
+    "Warrior",
+    "Guardian",
+    "Ranger",
+    "Cleric",
+    "Rogue",
+    "Mage"
+  ],
+  "slot7BehindBody": [
+    "Guardian",
+    "Ranger",
+    "Mage"
+  ],
+  "gloveReplacementRects": [
+    [
+      140,
+      670,
+      160,
+      232
+    ],
+    [
+      455,
+      699,
+      147,
+      216
+    ]
+  ],
+  "fit": {
+    "Warrior": [
+      {
+        "slot": 1,
+        "path": "Fit/Warrior/01-Head.png",
+        "contentBounds": [
+          240,
+          148,
+          337,
+          284
+        ]
+      },
+      {
+        "slot": 2,
+        "path": "Fit/Warrior/02-Chest.png",
+        "contentBounds": [
+          286,
+          565,
+          198,
+          139
+        ]
+      },
+      {
+        "slot": 3,
+        "path": "Fit/Warrior/03-Shoulders.png",
+        "contentBounds": [
+          210,
+          511,
+          384,
+          127
+        ]
+      },
+      {
+        "slot": 4,
+        "path": "Fit/Warrior/04-Thighs.png",
+        "contentBounds": [
+          266,
+          808,
+          285,
+          194
+        ]
+      },
+      {
+        "slot": 5,
+        "path": "Fit/Warrior/05-Gauntlets.png",
+        "contentBounds": [
+          172,
+          714,
+          401,
+          181
+        ]
+      },
+      {
+        "slot": 6,
+        "path": "Fit/Warrior/06-Boots.png",
+        "contentBounds": [
+          212,
+          988,
+          395,
+          319
+        ]
+      },
+      {
+        "slot": 7,
+        "path": "Fit/Warrior/07-Special-A.png",
+        "contentBounds": [
+          227,
+          412,
+          343,
+          174
+        ]
+      },
+      {
+        "slot": 8,
+        "path": "Fit/Warrior/08-Special-B.png",
+        "contentBounds": [
+          326,
+          710,
+          128,
+          137
+        ]
+      },
+      {
+        "slot": 9,
+        "path": "Fit/Warrior/09-Special-C.png",
+        "contentBounds": [
+          286,
+          518,
+          58,
+          66
+        ]
+      }
+    ],
+    "Guardian": [
+      {
+        "slot": 1,
+        "path": "Fit/Guardian/01-Head.png",
+        "contentBounds": [
+          225,
+          187,
+          300,
+          250
+        ]
+      },
+      {
+        "slot": 2,
+        "path": "Fit/Guardian/02-Chest.png",
+        "contentBounds": [
+          286,
+          565,
+          196,
+          139
+        ]
+      },
+      {
+        "slot": 3,
+        "path": "Fit/Guardian/03-Shoulders.png",
+        "contentBounds": [
+          209,
+          511,
+          386,
+          127
+        ]
+      },
+      {
+        "slot": 4,
+        "path": "Fit/Guardian/04-Thighs.png",
+        "contentBounds": [
+          266,
+          808,
+          279,
+          194
+        ]
+      },
+      {
+        "slot": 5,
+        "path": "Fit/Guardian/05-Gauntlets.png",
+        "contentBounds": [
+          172,
+          713,
+          400,
+          182
+        ]
+      },
+      {
+        "slot": 6,
+        "path": "Fit/Guardian/06-Boots.png",
+        "contentBounds": [
+          213,
+          988,
+          394,
+          319
+        ]
+      },
+      {
+        "slot": 7,
+        "path": "Fit/Guardian/07-Special-A.png",
+        "contentBounds": [
+          476,
+          444,
+          133,
+          378
+        ]
+      },
+      {
+        "slot": 8,
+        "path": "Fit/Guardian/08-Special-B.png",
+        "contentBounds": [
+          300,
+          740,
+          98,
+          185
+        ]
+      },
+      {
+        "slot": 9,
+        "path": "Fit/Guardian/09-Special-C.png",
+        "contentBounds": [
+          286,
+          518,
+          58,
+          66
+        ]
+      }
+    ],
+    "Ranger": [
+      {
+        "slot": 1,
+        "path": "Fit/Ranger/01-Head.png",
+        "contentBounds": [
+          200,
+          156,
+          348,
+          269
+        ]
+      },
+      {
+        "slot": 2,
+        "path": "Fit/Ranger/02-Chest.png",
+        "contentBounds": [
+          286,
+          565,
+          198,
+          139
+        ]
+      },
+      {
+        "slot": 3,
+        "path": "Fit/Ranger/03-Shoulders.png",
+        "contentBounds": [
+          213,
+          511,
+          377,
+          122
+        ]
+      },
+      {
+        "slot": 4,
+        "path": "Fit/Ranger/04-Thighs.png",
+        "contentBounds": [
+          266,
+          808,
+          283,
+          194
+        ]
+      },
+      {
+        "slot": 5,
+        "path": "Fit/Ranger/05-Gauntlets.png",
+        "contentBounds": [
+          172,
+          714,
+          400,
+          181
+        ]
+      },
+      {
+        "slot": 6,
+        "path": "Fit/Ranger/06-Boots.png",
+        "contentBounds": [
+          212,
+          989,
+          392,
+          319
+        ]
+      },
+      {
+        "slot": 7,
+        "path": "Fit/Ranger/07-Special-A.png",
+        "contentBounds": [
+          523,
+          333,
+          127,
+          247
+        ]
+      },
+      {
+        "slot": 8,
+        "path": "Fit/Ranger/08-Special-B.png",
+        "contentBounds": [
+          378,
+          704,
+          122,
+          144
+        ]
+      },
+      {
+        "slot": 9,
+        "path": "Fit/Ranger/09-Special-C.png",
+        "contentBounds": [
+          287,
+          518,
+          57,
+          66
+        ]
+      }
+    ],
+    "Cleric": [
+      {
+        "slot": 1,
+        "path": "Fit/Cleric/01-Head.png",
+        "contentBounds": [
+          234,
+          175,
+          274,
+          250
+        ]
+      },
+      {
+        "slot": 2,
+        "path": "Fit/Cleric/02-Chest.png",
+        "contentBounds": [
+          286,
+          565,
+          199,
+          139
+        ]
+      },
+      {
+        "slot": 3,
+        "path": "Fit/Cleric/03-Shoulders.png",
+        "contentBounds": [
+          214,
+          511,
+          376,
+          122
+        ]
+      },
+      {
+        "slot": 4,
+        "path": "Fit/Cleric/04-Thighs.png",
+        "contentBounds": [
+          266,
+          808,
+          280,
+          194
+        ]
+      },
+      {
+        "slot": 5,
+        "path": "Fit/Cleric/05-Gauntlets.png",
+        "contentBounds": [
+          172,
+          713,
+          402,
+          182
+        ]
+      },
+      {
+        "slot": 6,
+        "path": "Fit/Cleric/06-Boots.png",
+        "contentBounds": [
+          213,
+          990,
+          394,
+          317
+        ]
+      },
+      {
+        "slot": 7,
+        "path": "Fit/Cleric/07-Special-A.png",
+        "contentBounds": [
+          312,
+          564,
+          67,
+          102
+        ]
+      },
+      {
+        "slot": 8,
+        "path": "Fit/Cleric/08-Special-B.png",
+        "contentBounds": [
+          404,
+          708,
+          102,
+          142
+        ]
+      },
+      {
+        "slot": 9,
+        "path": "Fit/Cleric/09-Special-C.png",
+        "contentBounds": [
+          287,
+          518,
+          57,
+          66
+        ]
+      }
+    ],
+    "Rogue": [
+      {
+        "slot": 1,
+        "path": "Fit/Rogue/01-Head.png",
+        "contentBounds": [
+          230,
+          197,
+          303,
+          221
+        ]
+      },
+      {
+        "slot": 2,
+        "path": "Fit/Rogue/02-Chest.png",
+        "contentBounds": [
+          286,
+          565,
+          198,
+          139
+        ]
+      },
+      {
+        "slot": 3,
+        "path": "Fit/Rogue/03-Shoulders.png",
+        "contentBounds": [
+          217,
+          511,
+          371,
+          122
+        ]
+      },
+      {
+        "slot": 4,
+        "path": "Fit/Rogue/04-Thighs.png",
+        "contentBounds": [
+          266,
+          808,
+          283,
+          194
+        ]
+      },
+      {
+        "slot": 5,
+        "path": "Fit/Rogue/05-Gauntlets.png",
+        "contentBounds": [
+          172,
+          714,
+          400,
+          181
+        ]
+      },
+      {
+        "slot": 6,
+        "path": "Fit/Rogue/06-Boots.png",
+        "contentBounds": [
+          212,
+          986,
+          392,
+          321
+        ]
+      },
+      {
+        "slot": 7,
+        "path": "Fit/Rogue/07-Special-A.png",
+        "contentBounds": [
+          309,
+          411,
+          107,
+          63
+        ]
+      },
+      {
+        "slot": 8,
+        "path": "Fit/Rogue/08-Special-B.png",
+        "contentBounds": [
+          262,
+          680,
+          247,
+          183
+        ]
+      },
+      {
+        "slot": 9,
+        "path": "Fit/Rogue/09-Special-C.png",
+        "contentBounds": [
+          287,
+          518,
+          57,
+          66
+        ]
+      }
+    ],
+    "Mage": [
+      {
+        "slot": 1,
+        "path": "Fit/Mage/01-Head.png",
+        "contentBounds": [
+          178,
+          130,
+          395,
+          294
+        ]
+      },
+      {
+        "slot": 2,
+        "path": "Fit/Mage/02-Chest.png",
+        "contentBounds": [
+          286,
+          565,
+          199,
+          139
+        ]
+      },
+      {
+        "slot": 3,
+        "path": "Fit/Mage/03-Shoulders.png",
+        "contentBounds": [
+          213,
+          511,
+          378,
+          123
+        ]
+      },
+      {
+        "slot": 4,
+        "path": "Fit/Mage/04-Thighs.png",
+        "contentBounds": [
+          266,
+          808,
+          282,
+          194
+        ]
+      },
+      {
+        "slot": 5,
+        "path": "Fit/Mage/05-Gauntlets.png",
+        "contentBounds": [
+          172,
+          713,
+          400,
+          182
+        ]
+      },
+      {
+        "slot": 6,
+        "path": "Fit/Mage/06-Boots.png",
+        "contentBounds": [
+          213,
+          988,
+          392,
+          319
+        ]
+      },
+      {
+        "slot": 7,
+        "path": "Fit/Mage/07-Special-A.png",
+        "contentBounds": [
+          489,
+          335,
+          194,
+          261
+        ]
+      },
+      {
+        "slot": 8,
+        "path": "Fit/Mage/08-Special-B.png",
+        "contentBounds": [
+          373,
+          707,
+          114,
+          152
+        ]
+      },
+      {
+        "slot": 9,
+        "path": "Fit/Mage/09-Special-C.png",
+        "contentBounds": [
+          287,
+          518,
+          57,
+          66
+        ]
+      }
+    ]
+  }
+}
